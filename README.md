@@ -19,6 +19,10 @@ Or follow the [getting started guide](https://jahmad7.github.io/eight-ball-cohor
 
 Full documentation lives at [jahmad7.github.io/eight-ball-cohorts](https://jahmad7.github.io/eight-ball-cohorts/).
 
+## Support
+
+If this is useful to you, you can [buy me a coffee](https://buymeacoffee.com/junaidbuilds).
+
 ## Contributing
 
 ```sh

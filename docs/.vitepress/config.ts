@@ -20,6 +20,7 @@ export default defineConfig({
       { text: "Docs", link: "/introduction" },
       { text: `v${VERSION}`, link: REPO },
       { text: "GitHub", link: REPO },
+      { text: "Buy me a coffee", link: "https://buymeacoffee.com/junaidbuilds" },
     ],
     sidebar: [
       { text: "Introduction", link: "/introduction" },
@@ -59,6 +60,6 @@ export default defineConfig({
     ],
     search: { provider: "local" },
     outline: [2, 3],
-    footer: { message: "MIT licensed. Cohorts are for how to communicate, never for deciding what someone is offered." },
+    footer: { message: 'MIT licensed. Cohorts are for how to communicate, never for deciding what someone is offered.', copyright: 'Find this useful? <a href="https://buymeacoffee.com/junaidbuilds" target="_blank" rel="noopener">Buy me a coffee</a>.' },
   },
 });

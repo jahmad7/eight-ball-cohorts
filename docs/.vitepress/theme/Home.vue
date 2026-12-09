@@ -25,6 +25,7 @@ async function copy() {
       <a class="primary" :href="withBase('/introduction')">Get started</a>
       <a class="secondary" href="https://github.com/jahmad7/eight-ball-cohorts" target="_blank" rel="noopener">View on GitHub</a>
     </p>
+    <p class="coffee"><a href="https://buymeacoffee.com/junaidbuilds" target="_blank" rel="noopener">Buy me a coffee</a></p>
 
     <div class="ask">
       <p class="label">Ask your agent</p>
@@ -63,6 +64,10 @@ h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; font-weight: 700; lett
 .primary:hover { background: var(--vp-c-brand-2); }
 .secondary { color: var(--vp-c-text-1); border: 1px solid var(--vp-c-border); }
 .secondary:hover { border-color: var(--vp-c-text-2); }
+
+.coffee { margin: 18px 0 0; font-size: 14.5px; }
+.coffee a { color: var(--vp-c-text-2); text-decoration: underline; text-underline-offset: 3px; }
+.coffee a:hover { color: var(--vp-c-brand-1); }
 
 .ask { margin: 56px auto 0; max-width: 620px; text-align: left; }
 .label { margin: 0 0 8px 4px; font-size: 14px; font-weight: 600; color: var(--vp-c-text-2); }
