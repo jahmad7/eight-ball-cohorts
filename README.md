@@ -1,5 +1,7 @@
 # Eight Ball Cohorts
 
+Talk to your customers, not at them.
+
 Personality cohorts from user behaviour. Built as agent skills.
 
 ## Install

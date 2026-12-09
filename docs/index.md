@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Personality cohorts from user behaviour
+title: Talk to your customers, not at them
 titleTemplate: Eight Ball Cohorts
 sidebar: false
 aside: false

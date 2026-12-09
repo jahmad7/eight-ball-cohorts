@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { withBase } from "vitepress";
 import { ref } from "vue";
+import EightBall from "./EightBall.vue";
 
 const INSTALL = `Install Eight Ball Cohorts and set up this project. Follow
 https://raw.githubusercontent.com/jahmad7/eight-ball-cohorts/main/INSTALL.md`;
@@ -16,8 +17,8 @@ async function copy() {
 
 <template>
   <div class="home">
-    <img class="mark" :src="withBase('/logo.svg')" alt="" width="72" height="72" />
-    <h1>Know who you are talking to.</h1>
+    <div class="mark"><EightBall /></div>
+    <h1>Talk to your customers, not at them.</h1>
     <p class="lede">Agent skills that turn what your users do into personality cohorts, so you can reach each one the way that suits them.</p>
 
     <p class="actions">
@@ -51,8 +52,8 @@ async function copy() {
 </template>
 
 <style scoped>
-.home { max-width: 760px; margin: 0 auto; padding: 72px 24px 96px; text-align: center; }
-.mark { display: block; margin: 0 auto 28px; }
+.home { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; text-align: center; }
+.mark { margin: 0 auto 30px; }
 h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; font-weight: 700; letter-spacing: -0.025em; margin: 0; }
 .lede { margin: 18px auto 0; max-width: 32em; font-size: 19px; line-height: 1.6; color: var(--vp-c-text-2); }
 
@@ -75,7 +76,8 @@ h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.1; font-weight: 700; lett
 .points p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--vp-c-text-2); }
 
 @media (max-width: 700px) {
-  .home { padding: 44px 20px 72px; }
+  .home { padding: 28px 20px 72px; }
+  .mark { max-width: 190px; }
   .points { grid-template-columns: 1fr; gap: 26px; margin-top: 56px; }
   .box { padding: 46px 18px 18px; }
 }
