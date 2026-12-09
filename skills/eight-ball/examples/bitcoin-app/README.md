@@ -37,3 +37,14 @@ Run it and 18 of the 20 users get at least one answer, but only 5 are placed by 
 - Spiral Dynamics needs three, and buying behaviour says more about values than about temperament, so more users settle there.
 
 For an app like this, `values` and `focus` are the lenses event data supports best. `motivation` needs richer evidence, such as what people write.
+
+## Designing cohorts for it
+
+`cohorts.json` holds six cohorts designed from what `explore` shows, named for this app: Dip hunters, Scholars, Climbers, Connectors, Watchers, Stackers.
+
+```
+node scripts/eight-ball.mjs explore answered.json
+node scripts/eight-ball.mjs assign answered.json --def examples/bitcoin-app/cohorts.json --leaning --text
+```
+
+With settled results only, 11 users are placed and two cohorts are empty. Counting leanings, 17 are placed across all six, and the report marks which cohorts rest mostly on leanings.

@@ -2,6 +2,8 @@
 
 A cohort is a group of users who share a result on one or more lenses.
 
+This page covers grouping by a lens as it is. To have your own cohorts, with your own names and as many as you need, see [Designing cohorts](/concepts/designing-cohorts).
+
 ## Lenses
 
 | Lens | From | Cohorts |

@@ -2756,8 +2756,8 @@ function score(answers) {
   return scores;
 }
 function confidence(scores) {
-  const [top = 0, second = 0] = Object.values(scores).sort((a, b) => b - a);
-  return top <= 0 ? 0 : (top - second) / top;
+  const [top2 = 0, second = 0] = Object.values(scores).sort((a, b) => b - a);
+  return top2 <= 0 ? 0 : (top2 - second) / top2;
 }
 var ranked = (scores) => Object.entries(scores).sort((a, b) => b[1] - a[1]);
 
@@ -7033,6 +7033,153 @@ function readUsers(raw) {
   });
 }
 
+// src/design.ts
+var top = (scores) => {
+  const ranked2 = Object.entries(scores).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]);
+  if (!ranked2.length || ranked2[1] && ranked2[1][1] === ranked2[0][1]) return null;
+  return ranked2[0][0];
+};
+function reading(p, lens) {
+  const settled2 = LENSES[lens].read(p);
+  if (settled2) return { value: settled2, how: "settled" };
+  const lean = lens === "values" ? top(p.spiral.scores) : lens === "motivation" ? top(p.enneagram.scores) : lens === "focus" ? top(p.instinct.scores) : null;
+  return lean ? { value: lean, how: "leaning" } : null;
+}
+var share = (n, of) => of ? Math.round(n / of * 1e3) / 1e3 : 0;
+function explore(profiles) {
+  const total2 = profiles.length;
+  const used = Object.keys(LENSES).filter((lens) => profiles.some((p) => reading(p, lens)));
+  const lenses = used.map((lens) => {
+    const values = /* @__PURE__ */ new Map();
+    for (const p of profiles) {
+      const r = reading(p, lens);
+      if (!r) continue;
+      const row = values.get(r.value) ?? { settled: 0, leaning: 0 };
+      row[r.how]++;
+      values.set(r.value, row);
+    }
+    const rows = [...values].map(([value, n]) => ({ value, label: describe(`${lens}:${value}`)[0].label, ...n, share: share(n.settled + n.leaning, total2) })).sort((a, b) => b.settled + b.leaning - (a.settled + a.leaning));
+    const settled2 = rows.reduce((s, r) => s + r.settled, 0), leaning = rows.reduce((s, r) => s + r.leaning, 0);
+    return { lens, about: LENSES[lens].about, settled: settled2, leaning, none: total2 - settled2 - leaning, values: rows };
+  });
+  const pairs = [];
+  for (let i = 0; i < used.length; i++) for (let j = i + 1; j < used.length; j++) {
+    const cells2 = /* @__PURE__ */ new Map();
+    for (const p of profiles) {
+      const a = reading(p, used[i]), b = reading(p, used[j]);
+      if (a && b) cells2.set(`${used[i]}:${a.value}+${used[j]}:${b.value}`, (cells2.get(`${used[i]}:${a.value}+${used[j]}:${b.value}`) ?? 0) + 1);
+    }
+    const covered = [...cells2.values()].reduce((s, n) => s + n, 0);
+    if (covered) pairs.push({ by: [used[i], used[j]], covered, cells: [...cells2].map(([cohort, size]) => ({ cohort, size, share: share(size, total2) })).sort((a, b) => b.size - a.size).slice(0, 15) });
+  }
+  pairs.sort((a, b) => b.covered - a.covered);
+  const nothing = profiles.filter((p) => !used.some((lens) => reading(p, lens))).length;
+  return {
+    users: total2,
+    withNoReading: nothing,
+    lenses,
+    pairs: pairs.slice(0, 6),
+    note: "Settled means the evidence meets the framework's bar. Leaning means one trait leads on thinner evidence. Design cohorts around the lenses that cover most users; a lens that covers few cannot carry a cohort."
+  };
+}
+function checkDefinitions(defs) {
+  const problems = [];
+  const seen = /* @__PURE__ */ new Set();
+  defs.forEach((d, i) => {
+    const at = `Cohort ${i + 1}${d?.id ? ` (${d.id})` : ""}`;
+    if (!d?.id || !d?.name) problems.push(`${at}: needs an "id" and a "name".`);
+    if (d?.id && seen.has(d.id)) problems.push(`${at}: the id ${d.id} is used twice.`);
+    seen.add(d?.id);
+    const lenses = Object.keys(d?.match ?? {});
+    if (!lenses.length) problems.push(`${at}: needs a "match" with at least one lens.`);
+    for (const lens of lenses) {
+      if (!isLens(lens)) {
+        problems.push(`${at}: no lens called ${lens}. Choose from ${Object.keys(LENSES).join(", ")}.`);
+        continue;
+      }
+      const values = d.match[lens];
+      if (!Array.isArray(values) || !values.length) {
+        problems.push(`${at}: "${lens}" needs a list of values.`);
+        continue;
+      }
+      for (const v of values) if (!describe(`${lens}:${v}`)[0].known) problems.push(`${at}: ${lens} has no value "${v}". Run: describe ${lens}:<value>, or explore to see the values in your data.`);
+    }
+  });
+  return problems;
+}
+function assign(profiles, defs, leaning) {
+  const total2 = profiles.length;
+  const rows = defs.map((d) => ({ def: d, members: [], settled: 0, leaning: 0 }));
+  const unmatched = [], unassigned = [];
+  const overlaps = /* @__PURE__ */ new Map();
+  const lensesUsed = [...new Set(defs.flatMap((d) => Object.keys(d.match)))];
+  for (const p of profiles) {
+    const hits = [];
+    defs.forEach((d, at) => {
+      let lean = false;
+      for (const [lens, values] of Object.entries(d.match)) {
+        const r = reading(p, lens);
+        if (!r || r.how === "leaning" && !leaning || !values.includes(r.value)) return;
+        if (r.how === "leaning") lean = true;
+      }
+      hits.push({ at, lean });
+    });
+    if (hits.length) {
+      const first = hits[0];
+      rows[first.at].members.push(p.id);
+      rows[first.at][first.lean ? "leaning" : "settled"]++;
+      if (hits.length > 1) {
+        const key = hits.slice(0, 2).map((h) => defs[h.at].id).join(" + ");
+        overlaps.set(key, (overlaps.get(key) ?? 0) + 1);
+      }
+    } else if (lensesUsed.some((lens) => {
+      const r = reading(p, lens);
+      return r && (leaning || r.how === "settled");
+    })) unmatched.push(p);
+    else unassigned.push(p.id);
+  }
+  const gaps = /* @__PURE__ */ new Map();
+  for (const p of unmatched) {
+    const key = lensesUsed.map((lens) => {
+      const r = reading(p, lens);
+      return r && (leaning || r.how === "settled") ? `${lens}:${r.value}` : null;
+    }).filter(Boolean).join("+");
+    gaps.set(key, (gaps.get(key) ?? 0) + 1);
+  }
+  const cohorts = rows.map(({ def, members, settled: settled2, leaning: lean }) => ({
+    id: def.id,
+    name: def.name,
+    about: def.about ?? "",
+    match: def.match,
+    size: members.length,
+    share: share(members.length, total2),
+    settled: settled2,
+    leaning: lean,
+    members,
+    reach: Object.entries(def.match).flatMap(([lens, values]) => values.map((v) => describe(`${lens}:${v}`)[0]).filter((part) => part.play).map((part) => ({ lens, value: part.value, ...part.play })))
+  }));
+  const placed = cohorts.reduce((s, c) => s + c.size, 0);
+  const warnings = [];
+  for (const c of cohorts) {
+    if (!c.size) warnings.push(`${c.name} is empty. Nobody in this data fits its rule.`);
+    else if (c.share < 0.02 && total2 >= 100) warnings.push(`${c.name} holds under 2% of users. It may be too small to act on.`);
+    if (c.share > 0.4) warnings.push(`${c.name} holds ${(c.share * 100).toFixed(0)}% of users. It may be two cohorts; look at a second lens inside it.`);
+    if (c.size && c.leaning > c.settled) warnings.push(`${c.name} rests mostly on leanings, not settled results. Treat it as tentative.`);
+  }
+  if (unmatched.length > total2 * 0.1) warnings.push(`${unmatched.length} users have a reading but fit no cohort. See "unmatched" for what they look like.`);
+  if (overlaps.size) warnings.push('Some users fit more than one cohort and went to the first. See "overlaps".');
+  return {
+    users: total2,
+    placed,
+    leaningCounted: leaning,
+    cohorts,
+    unmatched: { size: unmatched.length, members: unmatched.map((p) => p.id), looksLike: [...gaps].map(([reading2, size]) => ({ reading: reading2, size })).sort((a, b) => b.size - a.size).slice(0, 12), why: "These users have a reading on the lenses used, but no cohort's rule covers it." },
+    unassigned: { size: unassigned.length, members: unassigned, why: leaning ? "No evidence on any lens the cohorts use." : "Not settled on any lens the cohorts use. Run with --leaning to count leading traits too." },
+    overlaps: [...overlaps].map(([cohorts2, users]) => ({ cohorts: cohorts2, users })).sort((a, b) => b.users - a.users),
+    warnings
+  };
+}
+
 // src/signals.ts
 function checkMap(rules) {
   const problems = [];
@@ -7120,6 +7267,13 @@ Scoring
       --min-size <n>                      Fold cohorts smaller than n into "unassigned". Default: 1
       --text                              A readable summary; without it, JSON
   eight-ball describe <cohort>          What a cohort means and how to reach it, such as motivation:type3
+
+Designing your own cohorts
+  eight-ball explore <file>             What the profiles show: how each lens splits your users and which combinations occur
+  eight-ball assign <file> --def <definitions>
+                                          Place users into cohorts you have defined, and show where the definitions fall short
+      --leaning                           Also count a leading trait where the result is not settled
+      --text                              A readable summary; without it, JSON
 
 Many users at once
   eight-ball signals <table> --map <map>
@@ -7238,6 +7392,47 @@ ${result.note}`);
       const about = describe(args[0]);
       if (!about.length || about.some((a) => !a.known)) fail(`${args[0]} is not a cohort. Names look like motivation:type3. Lenses: ${Object.keys(LENSES).join(", ")}.`);
       print({ cohort: args[0], parts: about, note: PLAYBOOK.note });
+      return;
+    }
+    case "explore": {
+      let users;
+      try {
+        users = readUsers(readJson(args[0]));
+      } catch (e) {
+        fail(e.message);
+      }
+      print(explore(users.map((u) => buildProfile(u.id, u.answers, u.birth))));
+      return;
+    }
+    case "assign": {
+      const defFile = flag(args, "--def");
+      const file2 = args.find((a) => !a.startsWith("--") && a !== defFile);
+      if (!defFile || !file2) fail("give a file of users and your definitions: eight-ball assign users.json --def cohorts.json. See the eight-ball skill, references/designing-cohorts.md.");
+      const raw = readJson(defFile);
+      const defs = Array.isArray(raw) ? raw : raw?.cohorts;
+      if (!Array.isArray(defs) || !defs.length) fail('the definitions must be a list of cohorts, or { "cohorts": [...] }.');
+      const wrong = checkDefinitions(defs);
+      if (wrong.length) fail(`the definitions have ${wrong.length} ${wrong.length === 1 ? "problem" : "problems"}:
+  ${wrong.join("\n  ")}`);
+      let users;
+      try {
+        users = readUsers(readJson(file2));
+      } catch (e) {
+        fail(e.message);
+      }
+      const result = assign(users.map((u) => buildProfile(u.id, u.answers, u.birth)), defs, args.includes("--leaning"));
+      if (!args.includes("--text")) return print(result);
+      console.log(`${result.users} users, ${result.placed} placed in ${result.cohorts.filter((c) => c.size).length} of ${result.cohorts.length} cohorts, ${result.unmatched.size} fit none, ${result.unassigned.size} unassigned.
+`);
+      for (const c of result.cohorts) {
+        console.log(`${c.name}  (${c.id})  ${c.size} ${c.size === 1 ? "user" : "users"}, ${(c.share * 100).toFixed(1)}%${c.leaning ? `, ${c.leaning} on a leaning` : ""}`);
+        if (c.about) console.log(`  ${c.about}`);
+        console.log(`  Rule: ${Object.entries(c.match).map(([lens, values]) => `${lens} is ${values.join(" or ")}`).join(", and ")}`);
+      }
+      if (result.unmatched.size) console.log(`
+Fit no cohort: ${result.unmatched.looksLike.map((g) => `${g.reading} (${g.size})`).join(", ")}`);
+      for (const w of result.warnings) console.log(`
+Note: ${w}`);
       return;
     }
     case "signals": {

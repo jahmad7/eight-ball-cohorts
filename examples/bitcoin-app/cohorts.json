@@ -1,0 +1,11 @@
+{
+  "note": "Six cohorts designed from what explore showed for the made-up Bitcoin app. The names and rules are an illustration of the method.",
+  "cohorts": [
+    { "id": "dip-hunters", "name": "Dip hunters", "about": "Act the moment the price moves. Want speed and a win.", "match": { "values": ["red"] } },
+    { "id": "scholars", "name": "Scholars", "about": "Read everything, hold their own coins, decide alone.", "match": { "values": ["yellow"] } },
+    { "id": "climbers", "name": "Climbers", "about": "Keep a streak, track progress, want to do better than last month.", "match": { "values": ["orange"] } },
+    { "id": "connectors", "name": "Connectors", "about": "Bring friends in and send to other people.", "match": { "motivation": ["type2"] } },
+    { "id": "watchers", "name": "Watchers", "about": "Check the price often, act rarely. Want reassurance before anything else.", "match": { "values": ["blue"], "motivation": ["type6", "type5", "type1"] } },
+    { "id": "stackers", "name": "Stackers", "about": "Set a recurring buy and leave it alone.", "match": { "values": ["blue"] } }
+  ]
+}

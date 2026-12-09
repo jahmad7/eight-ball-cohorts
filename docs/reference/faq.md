@@ -22,9 +22,13 @@ Install all nine. They are small, and the framework skills need the top-level on
 
 Not through these skills. They make no network requests. What your agent sends to its AI provider is a separate matter: see [Privacy](/concepts/privacy).
 
-## Can I rename the cohorts?
+## Can I have my own cohorts, with my own names?
 
-Yes. The labels are general. Rename them for your product in your own reporting. Keep the ids (`values:blue`) so the tools still understand them.
+Yes, and any number of them. The frameworks measure your users; your agent then designs cohorts on top: a name, a description and a rule over the lenses. See [Designing cohorts](/concepts/designing-cohorts).
+
+## How many cohorts should I have?
+
+As many as your data supports and your team would treat differently. Your agent can work this out with you: `explore` shows where the real groups are.
 
 ## Can I add my own framework?
 

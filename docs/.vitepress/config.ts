@@ -33,6 +33,7 @@ export default defineConfig({
           { text: "Answers", link: "/concepts/answers" },
           { text: "Signal maps", link: "/concepts/signal-maps" },
           { text: "Cohorts", link: "/concepts/cohorts" },
+          { text: "Designing cohorts", link: "/concepts/designing-cohorts" },
           { text: "Privacy", link: "/concepts/privacy" },
         ],
       },

@@ -74,3 +74,30 @@ test("the skill's single-file copy runs its own example from a folder with nothi
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test("explore shows what the profiles contain, and assign places users into designed cohorts", async () => {
+  const { assign, checkDefinitions, explore } = await import("../dist/index.js");
+  const rules = JSON.parse(fs.readFileSync("examples/bitcoin-app/map.json", "utf8")).rules;
+  const profiles = readTable(fs.readFileSync("examples/bitcoin-app/users.csv", "utf8")).map((u) => buildProfile(u.id, answersFrom(u.facts, rules)));
+  const seen = explore(profiles);
+  assert.equal(seen.users, 20);
+  const values = seen.lenses.find((l) => l.lens === "values");
+  assert.equal(values.settled, 11);
+  assert.ok(values.leaning > 0, "users with some evidence but no settled result are shown as leaning");
+  assert.equal(values.settled + values.leaning + values.none, 20);
+
+  const defs = JSON.parse(fs.readFileSync("examples/bitcoin-app/cohorts.json", "utf8")).cohorts;
+  assert.deepEqual(checkDefinitions(defs), []);
+  const strict = assign(profiles, defs, false), loose = assign(profiles, defs, true);
+  assert.ok(loose.placed > strict.placed, "counting leanings places more users");
+  for (const r of [strict, loose]) assert.equal(r.placed + r.unmatched.size + r.unassigned.size, 20);
+  assert.ok(loose.unassigned.members.includes("b_019"), "a user with no evidence is never placed");
+  // the first matching definition wins, so the specific cohort above the general one takes its users
+  const watchers = loose.cohorts.find((c) => c.id === "watchers"), stackers = loose.cohorts.find((c) => c.id === "stackers");
+  assert.ok(!watchers.members.some((m) => stackers.members.includes(m)));
+
+  assert.equal(checkDefinitions([{ id: "a", name: "A", match: { nope: ["x"] } }, { id: "a", name: "B", match: { values: ["mauve"] } }, { id: "c", name: "C", match: {} }]).length, 4);
+  const empty = assign(profiles, [{ id: "t", name: "Turquoise", match: { values: ["turquoise"] } }], true);
+  assert.ok(empty.warnings.some((w) => /empty/.test(w)));
+  assert.ok(empty.unmatched.looksLike.length > 0, "users the definitions miss are described");
+});

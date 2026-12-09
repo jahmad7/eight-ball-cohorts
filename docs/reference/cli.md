@@ -33,6 +33,15 @@ Options for `cohorts`:
 | `--min-size <n>` | Fold cohorts smaller than `n` into unassigned. Default 1. |
 | `--text` | A readable summary |
 
+## Designing your own cohorts
+
+| Command | Gives |
+| --- | --- |
+| `explore <file>` | How each lens splits your users, settled and leaning, and which combinations of two lenses occur |
+| `assign <file> --def <definitions>` | Users placed into cohorts you defined, with empty cohorts, oversized ones, unmatched users and overlaps |
+
+`assign` takes `--leaning` to also count a leading trait where the result is not settled, and `--text` for a readable summary. See [Designing cohorts](/concepts/designing-cohorts).
+
 ## Many users at once
 
 ```sh

@@ -39,7 +39,8 @@ Event data settles Spiral Dynamics far more often than Enneagram. Buying and usa
 1. **Ask what data there is and how many users.** That picks the route.
 2. **Read `references/guide.md`.** It says what counts as evidence, when to skip a question, and the answer format. Do not answer questions without it.
 3. **Turn data into answers**, by one of two routes below.
-4. **Build cohorts** and report them with the caveats at the end of this page.
+4. **Build cohorts.** Either group by a lens as it is, or design cohorts of your own: any number, with the business's own names. See "Designing your own cohorts".
+5. **Report** with the caveats at the end of this page.
 
 Use ids that are not names or emails. Do not put names, emails or raw messages into files you create.
 
@@ -78,7 +79,22 @@ node scripts/eight-ball.mjs describe values:orange
 
 `references/playbook.md` lists every behavioural cohort with what it wants, how to reach it and what to avoid.
 
+## Designing your own cohorts
+
+The lenses measure. They do not decide what the business's cohorts are. When someone asks for a set number of cohorts, for cohorts in their own language, or does not know how many they have and wants to find out, design them:
+
+```
+node scripts/eight-ball.mjs explore answered.json
+node scripts/eight-ball.mjs assign answered.json --def cohorts.json --text
+```
+
+`explore` shows how each lens splits the users and which combinations really occur. From that you propose cohorts, each a name, a description and a rule over the lenses, and `assign` places users into them and shows what the design misses: empty cohorts, oversized ones, users who fit none.
+
+Read `references/designing-cohorts.md` before doing this. It covers how to decide the number, how to write the rules, and what to say when someone wants more cohorts than their data supports.
+
 ## References
+
+- `references/designing-cohorts.md`: working out how many cohorts there are and defining them.
 
 - `references/guide.md`: how to answer from data. Read first.
 - `references/signals.md`: writing and checking a signal map.

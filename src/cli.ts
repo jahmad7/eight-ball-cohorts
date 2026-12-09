@@ -7,6 +7,7 @@ import { PLAYBOOK, QUESTIONS, SOURCE, TRAITS, VERSION, questionsFor } from "./fr
 import { GUIDE } from "./guide.js";
 import { chart, MEANINGS } from "./chart/index.js";
 import { BirthShape, readUsers } from "./input.js";
+import { assign, checkDefinitions, explore, type Definition } from "./design.js";
 import { buildProfile } from "./profile.js";
 import { answersFrom, checkMap, readTable, type Facts, type Rule } from "./signals.js";
 
@@ -25,6 +26,13 @@ Scoring
       --min-size <n>                      Fold cohorts smaller than n into "unassigned". Default: 1
       --text                              A readable summary; without it, JSON
   eight-ball describe <cohort>          What a cohort means and how to reach it, such as motivation:type3
+
+Designing your own cohorts
+  eight-ball explore <file>             What the profiles show: how each lens splits your users and which combinations occur
+  eight-ball assign <file> --def <definitions>
+                                          Place users into cohorts you have defined, and show where the definitions fall short
+      --leaning                           Also count a leading trait where the result is not settled
+      --text                              A readable summary; without it, JSON
 
 Many users at once
   eight-ball signals <table> --map <map>
@@ -140,6 +148,35 @@ async function main() {
       const about = describe(args[0]);
       if (!about.length || about.some((a) => !a.known)) fail(`${args[0]} is not a cohort. Names look like motivation:type3. Lenses: ${Object.keys(LENSES).join(", ")}.`);
       print({ cohort: args[0], parts: about, note: PLAYBOOK.note });
+      return;
+    }
+    case "explore": {
+      let users;
+      try { users = readUsers(readJson(args[0])); } catch (e) { fail((e as Error).message); }
+      print(explore(users.map((u) => buildProfile(u.id, u.answers, u.birth))));
+      return;
+    }
+    case "assign": {
+      const defFile = flag(args, "--def");
+      const file = args.find((a) => !a.startsWith("--") && a !== defFile);
+      if (!defFile || !file) fail("give a file of users and your definitions: eight-ball assign users.json --def cohorts.json. See the eight-ball skill, references/designing-cohorts.md.");
+      const raw = readJson(defFile);
+      const defs = (Array.isArray(raw) ? raw : (raw as { cohorts?: unknown })?.cohorts) as Definition[] | undefined;
+      if (!Array.isArray(defs) || !defs.length) fail("the definitions must be a list of cohorts, or { \"cohorts\": [...] }.");
+      const wrong = checkDefinitions(defs);
+      if (wrong.length) fail(`the definitions have ${wrong.length} ${wrong.length === 1 ? "problem" : "problems"}:\n  ${wrong.join("\n  ")}`);
+      let users;
+      try { users = readUsers(readJson(file)); } catch (e) { fail((e as Error).message); }
+      const result = assign(users.map((u) => buildProfile(u.id, u.answers, u.birth)), defs, args.includes("--leaning"));
+      if (!args.includes("--text")) return print(result);
+      console.log(`${result.users} users, ${result.placed} placed in ${result.cohorts.filter((c) => c.size).length} of ${result.cohorts.length} cohorts, ${result.unmatched.size} fit none, ${result.unassigned.size} unassigned.\n`);
+      for (const c of result.cohorts) {
+        console.log(`${c.name}  (${c.id})  ${c.size} ${c.size === 1 ? "user" : "users"}, ${(c.share * 100).toFixed(1)}%${c.leaning ? `, ${c.leaning} on a leaning` : ""}`);
+        if (c.about) console.log(`  ${c.about}`);
+        console.log(`  Rule: ${Object.entries(c.match).map(([lens, values]) => `${lens} is ${values.join(" or ")}`).join(", and ")}`);
+      }
+      if (result.unmatched.size) console.log(`\nFit no cohort: ${result.unmatched.looksLike.map((g) => `${g.reading} (${g.size})`).join(", ")}`);
+      for (const w of result.warnings) console.log(`\nNote: ${w}`);
       return;
     }
     case "signals": {
