@@ -13,7 +13,6 @@ export default defineConfig({
   description: "Agent skills that turn user behaviour into personality cohorts, so B2C companies can connect with their users.",
   cleanUrls: true,
   appearance: true,
-  markdown: { theme: { light: "github-light", dark: "github-dark" } },
   head: [["link", { rel: "icon", type: "image/svg+xml", href: "/eight-ball-cohorts/favicon.svg" }]],
   themeConfig: {
     logo: "/logo.svg",
