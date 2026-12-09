@@ -12,10 +12,13 @@ export default defineConfig({
   title: "Eight Ball Cohorts",
   description: "Agent skills that turn user behaviour into personality cohorts, so B2C companies can connect with their users.",
   cleanUrls: true,
-  appearance: "dark",
+  appearance: true,
+  markdown: { theme: { light: "github-light", dark: "github-dark" } },
   head: [["link", { rel: "icon", type: "image/svg+xml", href: "/eight-ball-cohorts/favicon.svg" }]],
   themeConfig: {
+    logo: "/logo.svg",
     nav: [
+      { text: "Docs", link: "/introduction" },
       { text: `v${VERSION}`, link: REPO },
       { text: "GitHub", link: REPO },
     ],
