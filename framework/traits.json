@@ -1,0 +1,195 @@
+{
+  "enneagram": {
+    "1": {
+      "name": "The Perfectionist",
+      "coreFear": "Being corrupt, defective, or wrong",
+      "coreDesire": "To be good, right, and have integrity",
+      "coreWound": "The belief that they must earn love by being flawless",
+      "purposeTheme": "Bringing order to chaos: reforming systems, raising standards, holding the line on what matters",
+      "atBest": "Wise, principled, fair. They become the person everyone trusts to do the right thing when it matters most.",
+      "underStress": "Rigid, critical, resentful. The inner critic turns outward and nothing: including themselves: is ever good enough.",
+      "blindSpot": "They confuse their opinions with objective truth. Their 'helpful corrections' often land as judgment.",
+      "growthPath": "Learning that imperfection is not a moral failure. Letting things be good enough. Finding joy in the messy, unfinished world."
+    },
+    "2": {
+      "name": "The Helper",
+      "coreFear": "Being unwanted, unloved, or dispensable",
+      "coreDesire": "To be loved and needed",
+      "coreWound": "The belief that their own needs don't matter: only other people's do",
+      "purposeTheme": "Genuine connection and service: seeing what others need before they know it themselves",
+      "atBest": "Generous, emotionally intelligent, warm. They create spaces where people feel genuinely seen and cared for.",
+      "underStress": "Manipulative, possessive, martyred. They give to get, then resent that no one gives back the same way.",
+      "blindSpot": "They think they don't have needs. They do: they've just learned to meet them indirectly through others.",
+      "growthPath": "Saying 'I need this' without guilt. Learning that receiving doesn't make them selfish: it makes them human."
+    },
+    "3": {
+      "name": "The Achiever",
+      "coreFear": "Being worthless or without inherent value",
+      "coreDesire": "To be valuable, successful, and admired",
+      "coreWound": "The belief that they are only loved for what they accomplish, not who they are",
+      "purposeTheme": "Inspiring others through authentic excellence: showing what's possible when talent meets integrity",
+      "atBest": "Inspiring, adaptable, genuine. They achieve things that actually matter and lift others in the process.",
+      "underStress": "Image-obsessed, deceptive, workaholic. They perform success instead of living it, and lose themselves in the role.",
+      "blindSpot": "They've been shape-shifting so long they may not know who they are when no one is watching.",
+      "growthPath": "Sitting still without producing. Discovering that they are not their resume. Being loved for showing up, not showing off."
+    },
+    "4": {
+      "name": "The Individualist",
+      "coreFear": "Having no identity or personal significance",
+      "coreDesire": "To be uniquely themselves and find their significance",
+      "coreWound": "The belief that something essential is missing in them that others have",
+      "purposeTheme": "Transforming pain into beauty: creating meaning from the depths of human experience",
+      "atBest": "Creative, emotionally honest, deeply empathetic. They give voice to feelings others can't articulate.",
+      "underStress": "Self-absorbed, envious, dramatic. They romanticize their suffering and push away the ordinary good.",
+      "blindSpot": "They chase what's missing so hard they miss what's already here. The longing itself becomes the identity.",
+      "growthPath": "Embracing the ordinary. Finding that equanimity is not numbness: it's wholeness. They are already complete."
+    },
+    "5": {
+      "name": "The Investigator",
+      "coreFear": "Being helpless, incompetent, or overwhelmed",
+      "coreDesire": "To be capable and competent",
+      "coreWound": "The belief that the world demands too much and gives too little: so they must conserve everything",
+      "purposeTheme": "Mastering complex systems and sharing deep knowledge: making the incomprehensible clear",
+      "atBest": "Visionary, perceptive, pioneering. They see patterns no one else can and build frameworks that change how people think.",
+      "underStress": "Isolated, hoarding, detached. They retreat into their mind and watch life from a safe, lonely distance.",
+      "blindSpot": "They prepare endlessly but rarely feel ready. Knowledge becomes a substitute for living.",
+      "growthPath": "Stepping out before they feel ready. Engaging with the world physically and emotionally, not just intellectually."
+    },
+    "6": {
+      "name": "The Loyalist",
+      "coreFear": "Being without support, security, or guidance",
+      "coreDesire": "To have security and support",
+      "coreWound": "The belief that the world is dangerous and they can't trust their own judgment",
+      "purposeTheme": "Building reliable systems and communities: being the steady ground others can stand on",
+      "atBest": "Courageous, loyal, community-minded. They face their fears and build the safety they once craved for everyone.",
+      "underStress": "Anxious, suspicious, reactive. They scan for threats constantly and either fight everything or freeze.",
+      "blindSpot": "They seek certainty in a world that doesn't offer it. Their doubt of others often masks doubt of themselves.",
+      "growthPath": "Trusting their own inner authority. Acting despite uncertainty. Discovering that courage is not the absence of fear."
+    },
+    "7": {
+      "name": "The Enthusiast",
+      "coreFear": "Being trapped in pain, deprivation, or boredom",
+      "coreDesire": "To be happy, stimulated, and free",
+      "coreWound": "The belief that if they stop moving, the pain will catch up",
+      "purposeTheme": "Synthesizing diverse experiences into vision: seeing possibilities where others see limits",
+      "atBest": "Joyful, versatile, visionary. They bring infectious energy and reframe limitations into adventures.",
+      "underStress": "Scattered, escapist, insatiable. They consume experiences without digesting them and avoid any discomfort.",
+      "blindSpot": "Their optimism is sometimes a defense. They reframe pain so fast they never actually feel it.",
+      "growthPath": "Staying with one thing long enough to go deep. Sitting with sadness. Finding that depth is more satisfying than breadth."
+    },
+    "8": {
+      "name": "The Challenger",
+      "coreFear": "Being controlled, harmed, or violated",
+      "coreDesire": "To protect themselves and determine their own path",
+      "coreWound": "The belief that vulnerability is weakness and the world only respects strength",
+      "purposeTheme": "Protecting the vulnerable and challenging unjust power: using strength in service of others",
+      "atBest": "Protective, magnanimous, empowering. They use their intensity to champion others and build something lasting.",
+      "underStress": "Dominating, confrontational, bulldozing. They confuse control with safety and intimidate to avoid being hurt.",
+      "blindSpot": "Their armor is so thick they've forgotten it's armor. They don't realize how much space they take up.",
+      "growthPath": "Showing tenderness without calling it weakness. Letting people in. Discovering that vulnerability is their greatest strength."
+    },
+    "9": {
+      "name": "The Peacemaker",
+      "coreFear": "Loss, fragmentation, or conflict",
+      "coreDesire": "To have inner peace and harmony",
+      "coreWound": "The belief that their presence doesn't matter: that asserting themselves will cause disconnection",
+      "purposeTheme": "Holding space for unity and healing: seeing all sides and bridging divides no one else can",
+      "atBest": "Healing, inclusive, steady. They bring people together and create peace not through avoidance but through genuine understanding.",
+      "underStress": "Passive, stubborn, checked-out. They merge with others' agendas and lose themselves in comfortable numbness.",
+      "blindSpot": "They think they're easygoing. They're actually sitting on a volcano of unspoken needs and quiet resentment.",
+      "growthPath": "Saying 'this matters to me' and meaning it. Showing up fully. Discovering that their voice is the one the room needs most."
+    }
+  },
+  "wings": {
+    "1w9": "Idealistic but more detached: the principled philosopher who reforms quietly",
+    "1w2": "Principled and warm: the activist who corrects because they care deeply about people",
+    "2w1": "Helpful with high standards: the devoted caretaker who gives with moral purpose",
+    "2w3": "Warm and charming: the hostess type who serves while also wanting recognition",
+    "3w2": "Achievement-oriented with genuine warmth: the charismatic leader who inspires through caring",
+    "3w4": "Driven but introspective: the artist-achiever torn between success and authenticity",
+    "4w3": "Creative with ambition: they want to be unique AND successful, which creates tension",
+    "4w5": "Deep and cerebral: the contemplative artist who processes everything through both heart and mind",
+    "5w4": "Analytical with emotional depth: the creative intellectual who sees beauty in systems",
+    "5w6": "Systematic and cautious: the careful researcher who builds knowledge brick by brick",
+    "6w5": "Anxious but analytical: the skeptic who researches everything before committing",
+    "6w7": "Loyal but adventurous: the friendly pragmatist who balances security with fun",
+    "7w6": "Enthusiastic but grounded: the entertainer who actually follows through on commitments",
+    "7w8": "High-energy and assertive: the maverick who turns ideas into reality with force",
+    "8w7": "Powerful and expansive: the empire-builder who dominates through charisma and appetite",
+    "8w9": "Strong but steady: the quiet leader whose power comes from immovable calm",
+    "9w8": "Peaceful with hidden strength: the gentle giant who surprises everyone when they finally push back",
+    "9w1": "Calm and principled: the quiet idealist who works behind the scenes for what's right"
+  },
+  "instincts": {
+    "SP": {
+      "label": "Self-Preservation",
+      "purposeLens": "Purpose expressed through building security, health, and material foundations: creating tangible structures that last"
+    },
+    "SX": {
+      "label": "Sexual/One-to-One",
+      "purposeLens": "Purpose expressed through intensity, deep bonds, and transformative one-on-one impact: quality over quantity"
+    },
+    "SO": {
+      "label": "Social",
+      "purposeLens": "Purpose expressed through community, influence, and group dynamics: reading the room and shaping collective direction"
+    }
+  },
+  "spiral": {
+    "beige": {
+      "name": "Survival",
+      "worldview": "The world is a dangerous place requiring moment-to-moment survival",
+      "purposeExpression": "Purpose through meeting basic needs and ensuring physical safety",
+      "blindSpot": "Difficulty seeing beyond immediate threats to longer-term meaning",
+      "transitionTo": "When survival is stable, the need for belonging and ritual emerges (Purple)"
+    },
+    "purple": {
+      "name": "Tribal/Magical",
+      "worldview": "The world is mysterious and enchanted: safety comes through belonging and tradition",
+      "purposeExpression": "Purpose through honoring ancestry, rituals, and sacred bonds: keeping the tribe safe and connected",
+      "blindSpot": "Can sacrifice individual truth for group harmony. Fear of breaking tradition keeps them small.",
+      "transitionTo": "When the tribe feels limiting, the need for individual power awakens (Red)"
+    },
+    "red": {
+      "name": "Power/Impulsive",
+      "worldview": "The world is a jungle: the strong survive and the bold win",
+      "purposeExpression": "Purpose through raw self-expression, dominance, and breaking free from constraints: leaving a mark",
+      "blindSpot": "Confuses power with purpose. Impact without integrity eventually collapses.",
+      "transitionTo": "When chaos becomes costly, the need for order and meaning emerges (Blue)"
+    },
+    "blue": {
+      "name": "Order/Authority",
+      "worldview": "The world has a rightful order: purpose comes from serving something greater than yourself",
+      "purposeExpression": "Purpose through duty, discipline, sacrifice, and moral conviction: holding the line on what's right",
+      "blindSpot": "Rigidity disguised as principle. Can become dogmatic and judge those who don't share their code.",
+      "transitionTo": "When the system feels constraining, the drive for personal achievement breaks through (Orange)"
+    },
+    "orange": {
+      "name": "Achievement/Strategic",
+      "worldview": "The world is full of opportunities: success goes to the smart and strategic",
+      "purposeExpression": "Purpose through excellence, innovation, and measurable impact: building, optimizing, winning",
+      "blindSpot": "Equates success with purpose. Can achieve everything and still feel empty. Uses metrics to avoid meaning.",
+      "transitionTo": "When winning feels hollow, the need for connection and authenticity calls (Green)"
+    },
+    "green": {
+      "name": "Communitarian/Egalitarian",
+      "worldview": "The world needs healing: everyone's voice matters and systems must serve all people",
+      "purposeExpression": "Purpose through community, equality, and heart-centered service: creating spaces where everyone belongs",
+      "blindSpot": "Consensus paralysis. Can be so inclusive they lose their own voice. Mistakes kindness for lack of boundaries.",
+      "transitionTo": "When inclusivity becomes ineffective, the need for systems thinking and integration emerges (Yellow)"
+    },
+    "yellow": {
+      "name": "Integrative/Systemic",
+      "worldview": "The world is a complex, interconnected system: all perspectives have partial truth",
+      "purposeExpression": "Purpose through integration, seeing the whole picture, and solving problems that require multiple paradigms",
+      "blindSpot": "Can become detached observers. Seeing all sides sometimes means standing on none.",
+      "transitionTo": "When systems thinking seeks deeper meaning, holistic consciousness opens (Turquoise)"
+    },
+    "turquoise": {
+      "name": "Holistic/Global",
+      "worldview": "The world is one living system: individual purpose and collective evolution are inseparable",
+      "purposeExpression": "Purpose through serving the whole: planetary thinking, interbeing, and wisdom that transcends individual frameworks",
+      "blindSpot": "Can seem impractical or ungrounded. The vision is so vast it can lose touch with immediate, human-scale action.",
+      "transitionTo": "Continued evolution toward even more integrated states of awareness"
+    }
+  }
+}

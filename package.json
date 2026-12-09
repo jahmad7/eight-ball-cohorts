@@ -1,0 +1,24 @@
+{
+  "name": "eight-ball-cohorts",
+  "version": "0.1.0",
+  "description": "Skills that let an AI agent turn user behaviour into personality cohorts.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p . && node scripts/build-skills.mjs",
+    "test": "npm run build && node --test test/",
+    "docs:dev": "npm --prefix docs run dev",
+    "docs:build": "npm --prefix docs run build"
+  },
+  "dependencies": {
+    "astronomy-engine": "^2.1.19",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "esbuild": "^0.28.2",
+    "typescript": "^5"
+  }
+}

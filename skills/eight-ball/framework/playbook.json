@@ -1,0 +1,48 @@
+{
+  "note": "Starting points for reaching each cohort, written from the trait descriptions in traits.json. They are hypotheses to test with your own users, not findings.",
+  "motivation": {
+    "type1": { "label": "Reformers", "wants": "To do it properly and be able to trust what they chose", "reach": "Show the standard you hold yourself to: how it is made, what is guaranteed, what you got wrong and fixed. Be exact.", "avoid": "Hype, vague claims, sloppy detail. One wrong fact costs the whole message." },
+    "type2": { "label": "Helpers", "wants": "To be needed and to look after the people they love", "reach": "Frame the product around someone they care for. Thank them. Make giving and sharing easy.", "avoid": "Making it only about them, or cold transactional language." },
+    "type3": { "label": "Achievers", "wants": "To get ahead and be seen succeeding", "reach": "Lead with the result and how fast they get it. Show progress, rank, streaks and what the best users do.", "avoid": "Long preambles, anything that wastes their time or makes them look average." },
+    "type4": { "label": "Individualists", "wants": "To be understood and to have something that is truly theirs", "reach": "Offer personalisation, a point of view and a story behind the thing. Let them make it their own.", "avoid": "Mass-market sameness, forced cheerfulness, being told what everyone else bought." },
+    "type5": { "label": "Investigators", "wants": "To understand fully before committing, and to keep their independence", "reach": "Give depth: specifications, how it works, comparisons, documentation. Let them explore alone and decide in their own time.", "avoid": "Pressure, countdown timers, phone calls, required sign-ups before they can look." },
+    "type6": { "label": "Loyalists", "wants": "To feel safe with a choice and know someone has their back", "reach": "Reduce risk: reviews, guarantees, clear returns, what happens if it goes wrong. Be consistent over time.", "avoid": "Surprises, small print, changing terms, anything that looks too good to be true." },
+    "type7": { "label": "Enthusiasts", "wants": "New experiences, options and something to look forward to", "reach": "Lead with what is new and what it opens up. Offer variety, bundles, early access. Keep it light.", "avoid": "Heavy commitment, long forms, dwelling on problems and limits." },
+    "type8": { "label": "Challengers", "wants": "To be in control and be dealt with straight", "reach": "Say it plainly and get to the point. Give them control: settings, direct lines, no gatekeeping. Respect a no.", "avoid": "Hedging, soft manipulation, being managed or talked down to." },
+    "type9": { "label": "Peacemakers", "wants": "Ease, comfort and no friction", "reach": "Make it simple and calm. Sensible defaults, one clear next step, reassurance that nothing will be a hassle.", "avoid": "Urgency, conflict, too many choices, anything that demands a quick decision." }
+  },
+  "stance": {
+    "assertive": { "label": "Go-getters", "wants": "To act and get what they are after", "reach": "Be direct and quick. Put the action first and the detail behind it.", "avoid": "Slow flows and asking permission at every step." },
+    "compliant": { "label": "Do-it-right", "wants": "To meet their responsibilities and do what is expected of them", "reach": "Show what is recommended, what others in their position do, and that they are doing it correctly.", "avoid": "Ambiguity about what the right choice is." },
+    "withdrawn": { "label": "Own-pace", "wants": "Space to think and decide without being pushed", "reach": "Let them browse, save and come back. Send fewer, better messages.", "avoid": "Frequent nudges and anything that needs an immediate answer." }
+  },
+  "center": {
+    "gut": { "label": "Instinct-led", "wants": "Autonomy and things being as they should be", "reach": "Appeal to what feels right and fair. Be straightforward.", "avoid": "Being pushed or controlled." },
+    "heart": { "label": "Image-and-relationship-led", "wants": "To be valued and seen in a good light", "reach": "Show how it reflects on them and connects them to others.", "avoid": "Ignoring how the choice makes them look or feel." },
+    "head": { "label": "Thinking-led", "wants": "Certainty and a plan", "reach": "Give information, options and a clear path. Answer the what-ifs.", "avoid": "Asking them to trust without reasons." }
+  },
+  "values": {
+    "beige": { "label": "Survival-focused", "wants": "Immediate needs met", "reach": "Be practical and immediate.", "avoid": "Abstraction." },
+    "purple": { "label": "Tradition-and-belonging", "wants": "To stay close to family, custom and their own people", "reach": "Speak to family, ritual, heritage and what has always been done. Use trusted community voices.", "avoid": "Mocking tradition or asking them to break from their group." },
+    "red": { "label": "Power-and-impulse", "wants": "Strength, respect and getting it now", "reach": "Be bold and immediate. Offer status, wins and instant reward.", "avoid": "Rules, lectures and waiting." },
+    "blue": { "label": "Order-and-duty", "wants": "To do the right thing by a clear standard", "reach": "Lean on rules, reliability, credentials and doing right by family and community. Be consistent.", "avoid": "Irreverence and moral vagueness." },
+    "orange": { "label": "Achievement-and-results", "wants": "To win, improve and get a measurable return", "reach": "Show results, efficiency, data and the smart choice. Offer upgrades and optimisation.", "avoid": "Appeals with no evidence or payoff." },
+    "green": { "label": "Community-and-authenticity", "wants": "Real connection, fairness and care for people and planet", "reach": "Show who makes it, who benefits and what you stand for. Involve the community. Be honest about trade-offs.", "avoid": "Hard selling, status games and green claims you cannot back up." },
+    "yellow": { "label": "Systems-and-independence", "wants": "To understand how things fit together and choose freely", "reach": "Give the whole picture and the trade-offs, then get out of the way. Offer flexibility and depth.", "avoid": "Dogma, one-size-fits-all and being told what to think." },
+    "turquoise": { "label": "Whole-picture", "wants": "To act for the good of the whole", "reach": "Connect the product to long-term and collective outcomes.", "avoid": "Narrow self-interest framing." }
+  },
+  "focus": {
+    "sp": { "label": "Security-first", "wants": "Health, comfort, money and home taken care of", "reach": "Talk about practical value, savings, durability and wellbeing.", "avoid": "Risk without a safety net." },
+    "sx": { "label": "Intensity-first", "wants": "Depth, chemistry and one-to-one connection", "reach": "Make it personal and vivid. Speak to one person, not a crowd.", "avoid": "Bland group messaging." },
+    "so": { "label": "Belonging-first", "wants": "A place in a group and a part to play in it", "reach": "Show the community, membership, shared goals and how they contribute.", "avoid": "Making them feel alone in it." }
+  },
+  "need": {
+    "body": { "label": "Body is the gap", "wants": "To feel better physically", "reach": "Offer rest, movement, food and physical ease.", "avoid": "Adding strain." },
+    "heart": { "label": "Feeling is the gap", "wants": "To feel more and be kinder to themselves", "reach": "Offer warmth, reflection and emotional support.", "avoid": "Clinical tone." },
+    "energy": { "label": "Energy is the gap", "wants": "Drive and focus that lasts", "reach": "Offer structure, momentum and small wins.", "avoid": "Overload." },
+    "connection": { "label": "Connection is the gap", "wants": "Closer relationships", "reach": "Offer ways to be with and reach other people.", "avoid": "Solo-only experiences." },
+    "mind": { "label": "Clarity is the gap", "wants": "A clearer head and better thinking", "reach": "Offer learning, perspective and tools to think with.", "avoid": "Noise." },
+    "spirit": { "label": "Meaning is the gap", "wants": "A sense of purpose and something larger", "reach": "Offer meaning, awe and contribution.", "avoid": "Pure utility framing." },
+    "abundance": { "label": "Money is the gap", "wants": "To feel secure and capable with money", "reach": "Offer value, control and confidence about spending.", "avoid": "Pressure to spend." }
+  }
+}

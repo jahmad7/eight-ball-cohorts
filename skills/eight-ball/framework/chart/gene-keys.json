@@ -1,0 +1,386 @@
+[
+  {
+    "key": 1,
+    "shadow": "Entropy",
+    "gift": "Freshness",
+    "siddhi": "Beauty"
+  },
+  {
+    "key": 2,
+    "shadow": "Dislocation",
+    "gift": "Orientation",
+    "siddhi": "Unity"
+  },
+  {
+    "key": 3,
+    "shadow": "Chaos",
+    "gift": "Innovation",
+    "siddhi": "Innocence"
+  },
+  {
+    "key": 4,
+    "shadow": "Intolerance",
+    "gift": "Understanding",
+    "siddhi": "Forgiveness"
+  },
+  {
+    "key": 5,
+    "shadow": "Impatience",
+    "gift": "Patience",
+    "siddhi": "Timelessness"
+  },
+  {
+    "key": 6,
+    "shadow": "Conflict",
+    "gift": "Diplomacy",
+    "siddhi": "Peace"
+  },
+  {
+    "key": 7,
+    "shadow": "Division",
+    "gift": "Guidance",
+    "siddhi": "Virtue"
+  },
+  {
+    "key": 8,
+    "shadow": "Mediocrity",
+    "gift": "Style",
+    "siddhi": "Exquisiteness"
+  },
+  {
+    "key": 9,
+    "shadow": "Inertia",
+    "gift": "Determination",
+    "siddhi": "Invincibility"
+  },
+  {
+    "key": 10,
+    "shadow": "Self-Obsession",
+    "gift": "Naturalness",
+    "siddhi": "Being"
+  },
+  {
+    "key": 11,
+    "shadow": "Obscurity",
+    "gift": "Idealism",
+    "siddhi": "Light"
+  },
+  {
+    "key": 12,
+    "shadow": "Vanity",
+    "gift": "Discrimination",
+    "siddhi": "Purity"
+  },
+  {
+    "key": 13,
+    "shadow": "Discord",
+    "gift": "Discernment",
+    "siddhi": "Empathy"
+  },
+  {
+    "key": 14,
+    "shadow": "Compromise",
+    "gift": "Competence",
+    "siddhi": "Bounteousness"
+  },
+  {
+    "key": 15,
+    "shadow": "Dullness",
+    "gift": "Magnetism",
+    "siddhi": "Florescence"
+  },
+  {
+    "key": 16,
+    "shadow": "Indifference",
+    "gift": "Versatility",
+    "siddhi": "Mastery"
+  },
+  {
+    "key": 17,
+    "shadow": "Opinion",
+    "gift": "Far-Sightedness",
+    "siddhi": "Omniscience"
+  },
+  {
+    "key": 18,
+    "shadow": "Judgement",
+    "gift": "Integrity",
+    "siddhi": "Perfection"
+  },
+  {
+    "key": 19,
+    "shadow": "Co-Dependence",
+    "gift": "Sensitivity",
+    "siddhi": "Sacrifice"
+  },
+  {
+    "key": 20,
+    "shadow": "Superficiality",
+    "gift": "Self-Assurance",
+    "siddhi": "Presence"
+  },
+  {
+    "key": 21,
+    "shadow": "Control",
+    "gift": "Authority",
+    "siddhi": "Valour"
+  },
+  {
+    "key": 22,
+    "shadow": "Dishonour",
+    "gift": "Graciousness",
+    "siddhi": "Grace"
+  },
+  {
+    "key": 23,
+    "shadow": "Complexity",
+    "gift": "Simplicity",
+    "siddhi": "Quintessence"
+  },
+  {
+    "key": 24,
+    "shadow": "Addiction",
+    "gift": "Invention",
+    "siddhi": "Silence"
+  },
+  {
+    "key": 25,
+    "shadow": "Constriction",
+    "gift": "Acceptance",
+    "siddhi": "Universal Love"
+  },
+  {
+    "key": 26,
+    "shadow": "Pride",
+    "gift": "Artfulness",
+    "siddhi": "Invisibility"
+  },
+  {
+    "key": 27,
+    "shadow": "Selfishness",
+    "gift": "Altruism",
+    "siddhi": "Selflessness"
+  },
+  {
+    "key": 28,
+    "shadow": "Purposelessness",
+    "gift": "Totality",
+    "siddhi": "Immortality"
+  },
+  {
+    "key": 29,
+    "shadow": "Half-Heartedness",
+    "gift": "Commitment",
+    "siddhi": "Devotion"
+  },
+  {
+    "key": 30,
+    "shadow": "Desire",
+    "gift": "Lightness",
+    "siddhi": "Rapture"
+  },
+  {
+    "key": 31,
+    "shadow": "Arrogance",
+    "gift": "Leadership",
+    "siddhi": "Humility"
+  },
+  {
+    "key": 32,
+    "shadow": "Failure",
+    "gift": "Preservation",
+    "siddhi": "Veneration"
+  },
+  {
+    "key": 33,
+    "shadow": "Forgetting",
+    "gift": "Mindfulness",
+    "siddhi": "Revelation"
+  },
+  {
+    "key": 34,
+    "shadow": "Force",
+    "gift": "Strength",
+    "siddhi": "Majesty"
+  },
+  {
+    "key": 35,
+    "shadow": "Hunger",
+    "gift": "Adventure",
+    "siddhi": "Boundlessness"
+  },
+  {
+    "key": 36,
+    "shadow": "Turbulence",
+    "gift": "Humanity",
+    "siddhi": "Compassion"
+  },
+  {
+    "key": 37,
+    "shadow": "Weakness",
+    "gift": "Equality",
+    "siddhi": "Tenderness"
+  },
+  {
+    "key": 38,
+    "shadow": "Struggle",
+    "gift": "Perseverance",
+    "siddhi": "Honour"
+  },
+  {
+    "key": 39,
+    "shadow": "Provocation",
+    "gift": "Dynamism",
+    "siddhi": "Liberation"
+  },
+  {
+    "key": 40,
+    "shadow": "Exhaustion",
+    "gift": "Resolve",
+    "siddhi": "Divine Will"
+  },
+  {
+    "key": 41,
+    "shadow": "Fantasy",
+    "gift": "Anticipation",
+    "siddhi": "Emanation"
+  },
+  {
+    "key": 42,
+    "shadow": "Expectation",
+    "gift": "Detachment",
+    "siddhi": "Celebration"
+  },
+  {
+    "key": 43,
+    "shadow": "Deafness",
+    "gift": "Insight",
+    "siddhi": "Epiphany"
+  },
+  {
+    "key": 44,
+    "shadow": "Interference",
+    "gift": "Teamwork",
+    "siddhi": "Synarchy"
+  },
+  {
+    "key": 45,
+    "shadow": "Dominance",
+    "gift": "Synergy",
+    "siddhi": "Communion"
+  },
+  {
+    "key": 46,
+    "shadow": "Seriousness",
+    "gift": "Delight",
+    "siddhi": "Ecstasy"
+  },
+  {
+    "key": 47,
+    "shadow": "Oppression",
+    "gift": "Transmutation",
+    "siddhi": "Transfiguration"
+  },
+  {
+    "key": 48,
+    "shadow": "Inadequacy",
+    "gift": "Resourcefulness",
+    "siddhi": "Wisdom"
+  },
+  {
+    "key": 49,
+    "shadow": "Reaction",
+    "gift": "Revolution",
+    "siddhi": "Rebirth"
+  },
+  {
+    "key": 50,
+    "shadow": "Corruption",
+    "gift": "Equilibrium",
+    "siddhi": "Harmony"
+  },
+  {
+    "key": 51,
+    "shadow": "Agitation",
+    "gift": "Initiative",
+    "siddhi": "Awakening"
+  },
+  {
+    "key": 52,
+    "shadow": "Stress",
+    "gift": "Restraint",
+    "siddhi": "Stillness"
+  },
+  {
+    "key": 53,
+    "shadow": "Immaturity",
+    "gift": "Expansion",
+    "siddhi": "Superabundance"
+  },
+  {
+    "key": 54,
+    "shadow": "Greed",
+    "gift": "Aspiration",
+    "siddhi": "Ascension"
+  },
+  {
+    "key": 55,
+    "shadow": "Victimisation",
+    "gift": "Freedom",
+    "siddhi": "Freedom"
+  },
+  {
+    "key": 56,
+    "shadow": "Distraction",
+    "gift": "Enrichment",
+    "siddhi": "Intoxication"
+  },
+  {
+    "key": 57,
+    "shadow": "Unease",
+    "gift": "Intuition",
+    "siddhi": "Clarity"
+  },
+  {
+    "key": 58,
+    "shadow": "Dissatisfaction",
+    "gift": "Vitality",
+    "siddhi": "Bliss"
+  },
+  {
+    "key": 59,
+    "shadow": "Dishonesty",
+    "gift": "Intimacy",
+    "siddhi": "Transparency"
+  },
+  {
+    "key": 60,
+    "shadow": "Limitation",
+    "gift": "Realism",
+    "siddhi": "Justice"
+  },
+  {
+    "key": 61,
+    "shadow": "Psychosis",
+    "gift": "Inspiration",
+    "siddhi": "Sanctity"
+  },
+  {
+    "key": 62,
+    "shadow": "Intellect",
+    "gift": "Precision",
+    "siddhi": "Impeccability"
+  },
+  {
+    "key": 63,
+    "shadow": "Doubt",
+    "gift": "Inquiry",
+    "siddhi": "Truth"
+  },
+  {
+    "key": 64,
+    "shadow": "Confusion",
+    "gift": "Imagination",
+    "siddhi": "Illumination"
+  }
+]

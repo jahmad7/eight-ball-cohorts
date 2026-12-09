@@ -1,0 +1,829 @@
+{
+  "western": {
+    "signs": {
+      "Aries": {
+        "purposeExpression": "Initiating, pioneering, leading the charge. Purpose lives in bold action and going first.",
+        "shadowExpression": "Impatience, recklessness, burning out from charging ahead without a plan."
+      },
+      "Taurus": {
+        "purposeExpression": "Building, stabilizing, creating lasting beauty. Purpose lives in patient, sensory-rich creation.",
+        "shadowExpression": "Stubbornness, possessiveness, resisting change long after it's needed."
+      },
+      "Gemini": {
+        "purposeExpression": "Connecting, communicating, translating ideas between worlds. Purpose lives in curiosity and versatile expression.",
+        "shadowExpression": "Scattered energy, superficiality, saying what people want to hear instead of what's true."
+      },
+      "Cancer": {
+        "purposeExpression": "Nurturing, protecting, creating emotional safety. Purpose lives in caring for and building a home: literal or metaphorical.",
+        "shadowExpression": "Clinging, moodiness, using emotional vulnerability as a shield against growth."
+      },
+      "Leo": {
+        "purposeExpression": "Creating, performing, leading with heart. Purpose lives in generous self-expression that inspires others.",
+        "shadowExpression": "Ego-driven need for attention, dramatizing everything, collapsing when not recognized."
+      },
+      "Virgo": {
+        "purposeExpression": "Refining, serving, improving systems. Purpose lives in making things work better and helping others heal.",
+        "shadowExpression": "Chronic self-criticism, analysis paralysis, losing the forest for the trees."
+      },
+      "Libra": {
+        "purposeExpression": "Harmonizing, partnering, creating justice and beauty. Purpose lives in balancing and bridging opposing forces.",
+        "shadowExpression": "Indecision, people-pleasing, losing their own identity in the pursuit of harmony."
+      },
+      "Scorpio": {
+        "purposeExpression": "Transforming, investigating, diving deep. Purpose lives in uncovering hidden truths and catalyzing profound change.",
+        "shadowExpression": "Obsessive control, suspicion, using intensity to manipulate rather than heal."
+      },
+      "Sagittarius": {
+        "purposeExpression": "Exploring, teaching, expanding horizons. Purpose lives in seeking meaning and sharing wisdom from experience.",
+        "shadowExpression": "Overcommitment, preachy moralizing, running from depth in the name of freedom."
+      },
+      "Capricorn": {
+        "purposeExpression": "Building, achieving, creating structures that serve. Purpose lives in disciplined mastery and responsible leadership.",
+        "shadowExpression": "Workaholism, emotional suppression, equating productivity with self-worth."
+      },
+      "Aquarius": {
+        "purposeExpression": "Innovating, disrupting, serving humanity. Purpose lives in thinking differently and building a better future for all.",
+        "shadowExpression": "Emotional detachment, contrarianism for its own sake, being so future-focused they miss the present."
+      },
+      "Pisces": {
+        "purposeExpression": "Healing, dreaming, dissolving boundaries. Purpose lives in compassion, creativity, and channeling the invisible.",
+        "shadowExpression": "Escapism, martyrdom, absorbing others' pain without knowing how to release it."
+      }
+    },
+    "planets": {
+      "Sun": {
+        "purposeMeaning": "Core identity and life direction: what you're here to become and express"
+      },
+      "Moon": {
+        "purposeMeaning": "Emotional foundation and inner needs: what you need to feel safe enough to pursue your purpose"
+      },
+      "Mercury": {
+        "purposeMeaning": "Communication style and thinking patterns: how you process and share ideas"
+      },
+      "Venus": {
+        "purposeMeaning": "Values and attraction: what you find beautiful, worthy, and worth building"
+      },
+      "Mars": {
+        "purposeMeaning": "Drive and assertion: how you fight for what matters and take action"
+      },
+      "Jupiter": {
+        "purposeMeaning": "Expansion and faith: where you grow, teach, and find meaning"
+      },
+      "Saturn": {
+        "purposeMeaning": "Discipline and mastery: the hard-won lessons that become your greatest authority"
+      },
+      "Uranus": {
+        "purposeMeaning": "Innovation and disruption: where you break from convention and pioneer"
+      },
+      "Neptune": {
+        "purposeMeaning": "Imagination and transcendence: where you dissolve boundaries and access the invisible"
+      },
+      "Pluto": {
+        "purposeMeaning": "Transformation and power: where you die and are reborn, and where you hold deep influence"
+      }
+    },
+    "houses": {
+      "1": {
+        "purposeArea": "Self-identity and personal presentation: how you show up in the world"
+      },
+      "2": {
+        "purposeArea": "Resources and self-worth: what you value and how you build material security"
+      },
+      "3": {
+        "purposeArea": "Communication and learning: your neighborhood of ideas and daily connections"
+      },
+      "4": {
+        "purposeArea": "Home and roots: your emotional foundation and where you come from"
+      },
+      "5": {
+        "purposeArea": "Creativity and joy: self-expression, play, romance, and what makes you come alive"
+      },
+      "6": {
+        "purposeArea": "Service and health: daily routines, work ethic, and how you care for body and others"
+      },
+      "7": {
+        "purposeArea": "Partnerships: committed relationships, collaborations, and how you relate one-on-one"
+      },
+      "8": {
+        "purposeArea": "Transformation and shared resources: intimacy, power dynamics, and deep change"
+      },
+      "9": {
+        "purposeArea": "Philosophy and expansion: higher learning, travel, belief systems, and teaching"
+      },
+      "10": {
+        "purposeArea": "Career and public role: your reputation, calling, and contribution to society"
+      },
+      "11": {
+        "purposeArea": "Community and vision: friendships, groups, and your hopes for the future"
+      },
+      "12": {
+        "purposeArea": "The unconscious and transcendence: hidden patterns, spirituality, and surrender"
+      }
+    },
+    "aspects": {
+      "conjunction": "Fusion: these energies are merged and amplified, for better or worse",
+      "opposition": "Tension: these forces pull in opposite directions, demanding integration and balance",
+      "trine": "Flow: natural talent and ease between these energies, sometimes taken for granted",
+      "square": "Friction: growth through challenge and conflict between these energies",
+      "sextile": "Opportunity: harmonious connection that requires conscious effort to activate"
+    }
+  },
+  "vedic": {
+    "nakshatras": {
+      "Ashwini": {
+        "deity": "Ashwini Kumaras (divine healers)",
+        "motivation": "Dharma",
+        "purposeTheme": "Rapid healing and initiation: you start things and get them moving fast"
+      },
+      "Bharani": {
+        "deity": "Yama (lord of death/transformation)",
+        "motivation": "Artha",
+        "purposeTheme": "Transformation through creative destruction: bringing new life through endings"
+      },
+      "Krittika": {
+        "deity": "Agni (fire god)",
+        "motivation": "Kama",
+        "purposeTheme": "Purification and cutting through illusion: burning away what's false to reveal truth"
+      },
+      "Rohini": {
+        "deity": "Brahma (creator)",
+        "motivation": "Moksha",
+        "purposeTheme": "Fertile creation and beauty: growing things that captivate and nourish"
+      },
+      "Mrigashira": {
+        "deity": "Soma (moon god)",
+        "motivation": "Moksha",
+        "purposeTheme": "The eternal search: following curiosity wherever it leads, never settling for easy answers"
+      },
+      "Ardra": {
+        "deity": "Rudra (storm god)",
+        "motivation": "Kama",
+        "purposeTheme": "Transformation through intensity: tearing down what doesn't work to rebuild better"
+      },
+      "Punarvasu": {
+        "deity": "Aditi (mother of gods)",
+        "motivation": "Artha",
+        "purposeTheme": "Renewal and return: the ability to bounce back and restore what was lost"
+      },
+      "Pushya": {
+        "deity": "Brihaspati (Jupiter)",
+        "motivation": "Dharma",
+        "purposeTheme": "Nourishment and spiritual teaching: providing wisdom and sustenance to others"
+      },
+      "Ashlesha": {
+        "deity": "Naga (serpent deity)",
+        "motivation": "Dharma",
+        "purposeTheme": "Deep perception and hypnotic influence: seeing what's hidden and wielding subtle power"
+      },
+      "Magha": {
+        "deity": "Pitris (ancestors)",
+        "motivation": "Artha",
+        "purposeTheme": "Royal authority and ancestral honor: carrying forward a legacy of leadership"
+      },
+      "Purva Phalguni": {
+        "deity": "Bhaga (god of delight)",
+        "motivation": "Kama",
+        "purposeTheme": "Creative pleasure and generosity: bringing joy, beauty, and celebration to life"
+      },
+      "Uttara Phalguni": {
+        "deity": "Aryaman (god of contracts)",
+        "motivation": "Moksha",
+        "purposeTheme": "Reliable patronage and service: building lasting partnerships and keeping promises"
+      },
+      "Hasta": {
+        "deity": "Savitar (sun god of skill)",
+        "motivation": "Moksha",
+        "purposeTheme": "Skillful craftsmanship: creating with hands and mind, mastering practical arts"
+      },
+      "Chitra": {
+        "deity": "Tvashtar (celestial architect)",
+        "motivation": "Kama",
+        "purposeTheme": "Architectural beauty: designing and building things of striking elegance"
+      },
+      "Swati": {
+        "deity": "Vayu (wind god)",
+        "motivation": "Artha",
+        "purposeTheme": "Independent movement and flexibility: thriving through adaptability and self-reliance"
+      },
+      "Vishakha": {
+        "deity": "Indra-Agni",
+        "motivation": "Dharma",
+        "purposeTheme": "Single-pointed determination: pursuing one great goal with unwavering focus"
+      },
+      "Anuradha": {
+        "deity": "Mitra (god of friendship)",
+        "motivation": "Dharma",
+        "purposeTheme": "Devoted friendship and collaboration: succeeding through deep, loyal partnerships"
+      },
+      "Jyeshtha": {
+        "deity": "Indra (king of gods)",
+        "motivation": "Artha",
+        "purposeTheme": "Protective leadership: rising to power through overcoming adversity and protecting others"
+      },
+      "Mula": {
+        "deity": "Nirriti (goddess of dissolution)",
+        "motivation": "Kama",
+        "purposeTheme": "Getting to the root: destroying illusions to reach fundamental truth"
+      },
+      "Purva Ashadha": {
+        "deity": "Apas (water goddess)",
+        "motivation": "Moksha",
+        "purposeTheme": "Invincible conviction: purifying and energizing others through unshakable faith"
+      },
+      "Uttara Ashadha": {
+        "deity": "Vishvadevas (universal gods)",
+        "motivation": "Moksha",
+        "purposeTheme": "Final victory through integrity: lasting achievement built on righteousness"
+      },
+      "Shravana": {
+        "deity": "Vishnu (preserver)",
+        "motivation": "Artha",
+        "purposeTheme": "Deep listening and learning: connecting people through knowledge and communication"
+      },
+      "Dhanishtha": {
+        "deity": "Vasu (gods of abundance)",
+        "motivation": "Dharma",
+        "purposeTheme": "Rhythmic abundance: creating wealth and harmony through alignment with natural flow"
+      },
+      "Shatabhisha": {
+        "deity": "Varuna (god of cosmic waters)",
+        "motivation": "Dharma",
+        "purposeTheme": "Healing and solitary mastery: working independently to heal what others can't"
+      },
+      "Purva Bhadrapada": {
+        "deity": "Aja Ekapada (one-footed goat)",
+        "motivation": "Artha",
+        "purposeTheme": "Fierce transformation: channeling intense energy toward spiritual and material goals"
+      },
+      "Uttara Bhadrapada": {
+        "deity": "Ahir Budhnya (serpent of the depths)",
+        "motivation": "Kama",
+        "purposeTheme": "Deep wisdom and controlled power: patient, steady force working beneath the surface"
+      },
+      "Revati": {
+        "deity": "Pushan (nourisher/guide)",
+        "motivation": "Moksha",
+        "purposeTheme": "Safe passage and compassion: guiding others through transitions with kindness"
+      }
+    },
+    "dashaLords": {
+      "Sun": {
+        "periodTheme": "A period of self-authority and visibility: stepping into leadership and owning your identity"
+      },
+      "Moon": {
+        "periodTheme": "A period of emotional growth and nurturing: connecting with your inner world and caring for others"
+      },
+      "Mars": {
+        "periodTheme": "A period of action and courage: fighting for what matters and building through effort"
+      },
+      "Mercury": {
+        "periodTheme": "A period of learning and communication: expanding your mind and expressing your ideas"
+      },
+      "Jupiter": {
+        "periodTheme": "A period of expansion and wisdom: growth through teaching, faith, and generosity"
+      },
+      "Venus": {
+        "periodTheme": "A period of beauty, love, and creativity: attracting what you desire and refining your values"
+      },
+      "Saturn": {
+        "periodTheme": "A period of discipline and maturation: building lasting structures through hard work and patience"
+      },
+      "Rahu": {
+        "periodTheme": "A period of intense desire and unconventional growth: breaking from tradition to pursue what calls you"
+      },
+      "Ketu": {
+        "periodTheme": "A period of release and spiritual insight: letting go of what no longer serves to find deeper truth"
+      }
+    }
+  },
+  "numerology": {
+    "lifePaths": {
+      "1": {
+        "purposeCall": "Pioneer. You're here to initiate, lead, and forge new paths. Your purpose requires independence and the courage to go first.",
+        "shadow": "Isolation disguised as independence. Stubbornness disguised as conviction. Leading so hard you forget to listen."
+      },
+      "2": {
+        "purposeCall": "Diplomat. You're here to harmonize, partner, and bring people together. Your purpose lives in the space between people.",
+        "shadow": "Losing yourself in others. Codependency disguised as devotion. Keeping the peace at the cost of your truth."
+      },
+      "3": {
+        "purposeCall": "Communicator. You're here to express, create, and inspire joy. Your purpose requires you to put your voice into the world.",
+        "shadow": "Performing instead of expressing. Scattered energy across too many outlets. Avoiding the deeper emotions beneath the charm."
+      },
+      "4": {
+        "purposeCall": "Builder. You're here to create structure, stability, and lasting foundations. Your purpose requires patience and discipline.",
+        "shadow": "Rigidity. Working hard without working smart. Building prisons and calling them foundations."
+      },
+      "5": {
+        "purposeCall": "Explorer. You're here to seek truth, experience freedom, and teach what you discover. Your purpose requires adventure and curiosity.",
+        "shadow": "Restlessness. Excess disguised as exploration. Running from commitment and calling it freedom."
+      },
+      "6": {
+        "purposeCall": "Nurturer. You're here to serve, heal, and take responsibility. Your purpose lives in creating beauty and caring for others.",
+        "shadow": "Martyrdom. Over-responsibility. Sacrificing your own needs while insisting you're fine."
+      },
+      "7": {
+        "purposeCall": "Seeker. You're here to go deep, analyze, and understand the mysteries beneath the surface. Your purpose requires solitude and inner work.",
+        "shadow": "Isolation. Over-analysis that prevents action. Spiritual bypassing to avoid messy human emotions."
+      },
+      "8": {
+        "purposeCall": "Authority. You're here to master the material world, build power, and create abundance for others. Your purpose requires boldness.",
+        "shadow": "Obsession with control. Using power to dominate rather than empower. Material success as a substitute for inner worth."
+      },
+      "9": {
+        "purposeCall": "Humanitarian. You're here to complete cycles, release the old, and serve the collective good. Your purpose is bigger than yourself.",
+        "shadow": "Difficulty letting go. Resentment from giving too much. Losing yourself in grand ideals while ignoring immediate needs."
+      },
+      "11": {
+        "purposeCall": "Visionary. Master number: you're here to inspire, channel intuition, and illuminate a higher path. You sense what others cannot.",
+        "shadow": "Nervous energy. The weight of heightened sensitivity. Doubting your own intuitive knowing because it can't be proven."
+      },
+      "22": {
+        "purposeCall": "Master Builder. Master number: you're here to turn visionary ideas into concrete, large-scale reality. You build things that outlast you.",
+        "shadow": "Overwhelm from the gap between vision and reality. Perfectionism that paralyzes. The pressure of potential."
+      },
+      "33": {
+        "purposeCall": "Master Teacher. Master number: you're here to heal, teach, and uplift through selfless service and unconditional compassion.",
+        "shadow": "Burnout from trying to save everyone. Difficulty accepting that you can't fix the world single-handedly."
+      }
+    },
+    "expressionNumbers": {
+      "1": "Natural talents: leadership, originality, self-starting",
+      "2": "Natural talents: mediation, sensitivity, partnership",
+      "3": "Natural talents: self-expression, creativity, social charisma",
+      "4": "Natural talents: organization, reliability, systematic building",
+      "5": "Natural talents: adaptability, curiosity, versatile communication",
+      "6": "Natural talents: caregiving, aesthetic sense, responsible nurturing",
+      "7": "Natural talents: research, analysis, spiritual perception",
+      "8": "Natural talents: executive ability, financial acumen, strategic power",
+      "9": "Natural talents: compassion, artistic vision, broad understanding",
+      "11": "Natural talents: intuitive inspiration, spiritual teaching, visionary art",
+      "22": "Natural talents: large-scale building, practical idealism, organizational mastery",
+      "33": "Natural talents: healing presence, master teaching, selfless guidance"
+    },
+    "soulUrgeNumbers": {
+      "1": "Deep desire: to lead and be recognized for originality",
+      "2": "Deep desire: to love deeply and be truly needed",
+      "3": "Deep desire: to express creatively and bring joy",
+      "4": "Deep desire: to build something lasting and orderly",
+      "5": "Deep desire: to experience freedom and variety",
+      "6": "Deep desire: to nurture and create a beautiful home or community",
+      "7": "Deep desire: to understand the deeper truth beneath everything",
+      "8": "Deep desire: to achieve material mastery and influence",
+      "9": "Deep desire: to make the world a better place",
+      "11": "Deep desire: to inspire and channel higher wisdom",
+      "22": "Deep desire: to leave a lasting legacy that serves humanity",
+      "33": "Deep desire: to heal and uplift through unconditional love"
+    },
+    "personalityNumbers": {
+      "1": "How others see you: independent, confident, sometimes intimidating",
+      "2": "How others see you: gentle, approachable, diplomatic",
+      "3": "How others see you: charming, witty, socially magnetic",
+      "4": "How others see you: solid, trustworthy, no-nonsense",
+      "5": "How others see you: dynamic, adventurous, unpredictable",
+      "6": "How others see you: warm, responsible, put-together",
+      "7": "How others see you: mysterious, intelligent, somewhat aloof",
+      "8": "How others see you: powerful, authoritative, impressive",
+      "9": "How others see you: calm, wise, accepting of everyone",
+      "11": "How others see you: electric, intense, unusually perceptive",
+      "22": "How others see you: capable, ambitious, building something big",
+      "33": "How others see you: radiantly caring, almost saintly in devotion"
+    }
+  },
+  "chinese": {
+    "animals": {
+      "Rat": {
+        "purposeArchetype": "The Strategic Initiator",
+        "strengths": "Resourceful, adaptable, quick-witted. First to spot opportunity and clever enough to seize it.",
+        "shadow": "Can hoard resources and knowledge out of fear. Opportunism without purpose becomes manipulation."
+      },
+      "Ox": {
+        "purposeArchetype": "The Steady Builder",
+        "strengths": "Patient, dependable, methodical. Builds things that last through sheer determination.",
+        "shadow": "Stubbornness disguised as persistence. Can resist change long past the point of usefulness."
+      },
+      "Tiger": {
+        "purposeArchetype": "The Courageous Catalyst",
+        "strengths": "Bold, magnetic, protective. Charges into situations others avoid and inspires others to follow.",
+        "shadow": "Impulsiveness and temper. Can confuse intensity with depth and action with progress."
+      },
+      "Rabbit": {
+        "purposeArchetype": "The Diplomatic Creator",
+        "strengths": "Elegant, perceptive, peace-making. Creates beauty and harmony wherever they go.",
+        "shadow": "Conflict avoidance becomes people-pleasing. Can sacrifice authenticity for comfort."
+      },
+      "Dragon": {
+        "purposeArchetype": "The Visionary Leader",
+        "strengths": "Charismatic, ambitious, lucky. Natural leader who thinks in grand terms and inspires belief.",
+        "shadow": "Grandiosity without grounding. Can promise more than they deliver and mistake ambition for achievement."
+      },
+      "Snake": {
+        "purposeArchetype": "The Deep Knower",
+        "strengths": "Intuitive, wise, strategic. Reads situations and people with uncanny accuracy.",
+        "shadow": "Secretiveness and suspicion. Keeps so much hidden that intimacy becomes impossible."
+      },
+      "Horse": {
+        "purposeArchetype": "The Freedom Seeker",
+        "strengths": "Energetic, independent, passionate. Brings enthusiasm and forward momentum to everything.",
+        "shadow": "Restlessness disguised as freedom. Runs from depth and commitment when things get hard."
+      },
+      "Goat": {
+        "purposeArchetype": "The Gentle Artist",
+        "strengths": "Creative, empathetic, nurturing. Brings beauty and emotional intelligence to practical situations.",
+        "shadow": "Dependency and indecision. Can wait for others to provide structure instead of creating their own."
+      },
+      "Monkey": {
+        "purposeArchetype": "The Ingenious Problem-Solver",
+        "strengths": "Clever, versatile, entertaining. Finds creative solutions others miss and makes everything more fun.",
+        "shadow": "Trickery and superficiality. Can be so clever they outsmart themselves and avoid real depth."
+      },
+      "Rooster": {
+        "purposeArchetype": "The Honest Organizer",
+        "strengths": "Observant, precise, courageous. Speaks truth and brings order to chaos with sharp attention to detail.",
+        "shadow": "Criticism and perfectionism. Can be so focused on flaws they miss the bigger picture."
+      },
+      "Dog": {
+        "purposeArchetype": "The Loyal Protector",
+        "strengths": "Faithful, honest, justice-oriented. Stands by their people and fights for what's right.",
+        "shadow": "Anxiety and cynicism. Can become suspicious and pessimistic when trust is broken."
+      },
+      "Pig": {
+        "purposeArchetype": "The Generous Connector",
+        "strengths": "Sincere, tolerant, generous. Creates abundance and brings people together through warmth.",
+        "shadow": "Naivety and over-indulgence. Can be taken advantage of or use pleasure to avoid difficult truths."
+      }
+    },
+    "elements": {
+      "Wood": {
+        "expression": "Growth-oriented and expansive. Purpose channeled through creation, development, and nurturing new things into being."
+      },
+      "Fire": {
+        "expression": "Passionate and illuminating. Purpose channeled through inspiration, transformation, and bringing warmth and light to others."
+      },
+      "Earth": {
+        "expression": "Grounding and stabilizing. Purpose channeled through support, nourishment, and creating solid foundations for others."
+      },
+      "Metal": {
+        "expression": "Refined and structured. Purpose channeled through precision, values, and cutting through to what's essential."
+      },
+      "Water": {
+        "expression": "Flowing and deep. Purpose channeled through wisdom, adaptability, and navigating the depths others fear."
+      }
+    }
+  },
+  "humanDesign": {
+    "gates": {
+      "1": {
+        "name": "Self-Expression",
+        "theme": "Creative individuality",
+        "purposeInterpretation": "You carry the energy of pure creative self-expression. Your purpose involves being authentically yourself, even when it feels vulnerable, and inspiring others to do the same."
+      },
+      "2": {
+        "name": "The Direction of Self",
+        "theme": "Receptive knowing",
+        "purposeInterpretation": "You have a deep inner knowing about the right direction: but it works through receptivity, not force. Your purpose unfolds when you wait for the pull rather than pushing."
+      },
+      "3": {
+        "name": "Ordering",
+        "theme": "Innovation through trial",
+        "purposeInterpretation": "You learn through experimentation and apparent 'failure.' Your purpose is to try things others won't, discover what works, and share those hard-won insights."
+      },
+      "4": {
+        "name": "Formulization",
+        "theme": "Mental solutions",
+        "purposeInterpretation": "You find answers to life's questions by processing them mentally until a formula clicks. Your purpose involves sharing solutions that help others navigate confusion."
+      },
+      "5": {
+        "name": "Waiting",
+        "theme": "Fixed rhythms",
+        "purposeInterpretation": "You operate on natural rhythms and timing that can't be rushed. Your purpose requires patience and trust in the organic timing of your life."
+      },
+      "6": {
+        "name": "Friction",
+        "theme": "Emotional depth",
+        "purposeInterpretation": "You experience life through deep emotional waves. Your purpose involves navigating and transforming emotional intensity into wisdom and intimacy."
+      },
+      "7": {
+        "name": "The Role of Self",
+        "theme": "Leadership in interaction",
+        "purposeInterpretation": "You naturally step into leadership roles, especially when guiding others toward their direction. Your purpose is to lead by example, not by force."
+      },
+      "8": {
+        "name": "Contribution",
+        "theme": "Making a mark",
+        "purposeInterpretation": "You need to make your unique contribution known. Your purpose involves creative self-expression that contributes something distinctive to the collective."
+      },
+      "9": {
+        "name": "Focus",
+        "theme": "Determination and taming",
+        "purposeInterpretation": "You bring an extraordinary ability to focus and concentrate energy. Your purpose involves taking complex, wild ideas and giving them practical form."
+      },
+      "10": {
+        "name": "Treading",
+        "theme": "Behavior of the self",
+        "purposeInterpretation": "You embody love of self in action. Your purpose involves modeling self-acceptance and authentic behavior that empowers others to live genuinely."
+      },
+      "11": {
+        "name": "Peace",
+        "theme": "Ideas and stimulation",
+        "purposeInterpretation": "You are flooded with ideas and mental imagery. Your purpose involves sharing these conceptual visions to stimulate and inspire: not necessarily to execute them yourself."
+      },
+      "12": {
+        "name": "Caution",
+        "theme": "Articulation and expression",
+        "purposeInterpretation": "You have a gift for expressing deep feelings through words, art, or music: but only when the mood strikes. Your purpose unfolds through creative expression in the right emotional timing."
+      },
+      "13": {
+        "name": "The Listener",
+        "theme": "Witnessing and recording",
+        "purposeInterpretation": "You are a natural keeper of stories and secrets. Your purpose involves witnessing others' experiences and reflecting their wisdom back to them."
+      },
+      "14": {
+        "name": "Power Skills",
+        "theme": "Empowerment through resources",
+        "purposeInterpretation": "You have a gift for generating and managing resources. Your purpose involves using material power to fuel meaningful work and empower others."
+      },
+      "15": {
+        "name": "Extremes",
+        "theme": "Love of humanity",
+        "purposeInterpretation": "You embrace the full spectrum of human experience. Your purpose involves accepting and loving humanity in all its messy extremes."
+      },
+      "16": {
+        "name": "Skills",
+        "theme": "Mastery through repetition",
+        "purposeInterpretation": "You develop mastery through dedicated practice and enthusiasm. Your purpose involves becoming so skilled at something that your passion becomes infectious."
+      },
+      "17": {
+        "name": "Opinions",
+        "theme": "Following through",
+        "purposeInterpretation": "You see logical patterns others miss. Your purpose involves organizing thoughts into coherent frameworks that help others make sense of complexity."
+      },
+      "18": {
+        "name": "Correction",
+        "theme": "Work on what's been spoiled",
+        "purposeInterpretation": "You instinctively see what's broken and how to fix it. Your purpose involves challenging and improving established patterns and systems."
+      },
+      "19": {
+        "name": "Wanting",
+        "theme": "Approach and sensitivity",
+        "purposeInterpretation": "You feel the needs of others deeply: sometimes before they know themselves. Your purpose involves meeting essential needs and creating inclusive community."
+      },
+      "20": {
+        "name": "The Now",
+        "theme": "Contemplation in the present",
+        "purposeInterpretation": "You have the ability to be fully present and articulate what is happening right now. Your purpose lives in the immediate moment, not in plans or memories."
+      },
+      "21": {
+        "name": "The Hunter",
+        "theme": "Control and willpower",
+        "purposeInterpretation": "You need to be in control of your own resources and territory. Your purpose involves mastering your domain through willpower and self-sufficiency."
+      },
+      "22": {
+        "name": "Openness",
+        "theme": "Grace under pressure",
+        "purposeInterpretation": "You have emotional depth that, when mature, becomes grace and social intelligence. Your purpose involves emotional openness that gives others permission to feel."
+      },
+      "23": {
+        "name": "Assimilation",
+        "theme": "Simplifying complexity",
+        "purposeInterpretation": "You can take complex, innovative ideas and break them into language others understand. Your purpose involves translating the new into the accessible."
+      },
+      "24": {
+        "name": "Rationalization",
+        "theme": "Returning and renewal",
+        "purposeInterpretation": "You revisit ideas and experiences until they reveal their deeper meaning. Your purpose involves patient mental processing that produces genuine insight."
+      },
+      "25": {
+        "name": "Innocence",
+        "theme": "Universal love",
+        "purposeInterpretation": "You carry an energy of unconditional acceptance. Your purpose involves maintaining spiritual innocence and loving without agenda or condition."
+      },
+      "26": {
+        "name": "The Taming Power",
+        "theme": "The trickster and egoist",
+        "purposeInterpretation": "You can convince anyone of anything when you believe in it. Your purpose involves using your persuasive power to promote what truly serves."
+      },
+      "27": {
+        "name": "Nourishment",
+        "theme": "Caring and nurturing",
+        "purposeInterpretation": "You are built to care for and nourish others. Your purpose involves providing sustenance: physical, emotional, or spiritual: to those in your care."
+      },
+      "28": {
+        "name": "The Game Player",
+        "theme": "Struggle and risk",
+        "purposeInterpretation": "You need to find something worth struggling for. Your purpose involves taking meaningful risks and fighting for what gives life purpose."
+      },
+      "29": {
+        "name": "Perseverance",
+        "theme": "Saying yes",
+        "purposeInterpretation": "You commit deeply once you say yes. Your purpose involves learning to say yes only to what's truly aligned, then persevering through it completely."
+      },
+      "30": {
+        "name": "Feelings",
+        "theme": "Recognition of feelings",
+        "purposeInterpretation": "You feel the full intensity of life's emotional spectrum. Your purpose involves letting these feelings fuel desire for new experience and meaning."
+      },
+      "31": {
+        "name": "Leading",
+        "theme": "Democratic leadership",
+        "purposeInterpretation": "You influence through speaking from experience, not authority. Your purpose involves leading others through the power of your demonstrated example."
+      },
+      "32": {
+        "name": "Continuity",
+        "theme": "Endurance and adaptation",
+        "purposeInterpretation": "You instinctively know which transformations will succeed and which will fail. Your purpose involves sustaining what works through periods of change."
+      },
+      "33": {
+        "name": "Privacy",
+        "theme": "Retreat and reflection",
+        "purposeInterpretation": "You need periods of withdrawal to process experience into wisdom. Your purpose involves retreating, reflecting, and then sharing the story when the time is right."
+      },
+      "34": {
+        "name": "Power",
+        "theme": "Pure sacral power",
+        "purposeInterpretation": "You carry immense energy for doing and creating. Your purpose involves channeling raw power into meaningful response: acting only when your body says yes."
+      },
+      "35": {
+        "name": "Change",
+        "theme": "Progress through experience",
+        "purposeInterpretation": "You are driven to seek new experiences. Your purpose involves collecting diverse life experiences and sharing the wisdom they produce."
+      },
+      "36": {
+        "name": "Crisis",
+        "theme": "Darkening of the light",
+        "purposeInterpretation": "You are drawn to emotional intensity and crisis. Your purpose involves developing the emotional resilience to navigate darkness and emerge with compassion."
+      },
+      "37": {
+        "name": "Friendship",
+        "theme": "Family and community",
+        "purposeInterpretation": "You create and maintain the bonds that hold communities together. Your purpose involves building chosen family and nurturing belonging."
+      },
+      "38": {
+        "name": "The Fighter",
+        "theme": "Opposition and stubbornness",
+        "purposeInterpretation": "You fight for individual purpose and meaning. Your purpose involves standing firm in what you believe even when pressured to conform."
+      },
+      "39": {
+        "name": "Provocation",
+        "theme": "The provocateur",
+        "purposeInterpretation": "You provoke emotional responses in others: not randomly, but to awaken their spirit. Your purpose involves challenging complacency through emotional honesty."
+      },
+      "40": {
+        "name": "Aloneness",
+        "theme": "Delivery through solitude",
+        "purposeInterpretation": "You need time alone to recharge and maintain your ability to provide for others. Your purpose involves balancing generous giving with necessary solitude."
+      },
+      "41": {
+        "name": "Contraction",
+        "theme": "Decrease and imagination",
+        "purposeInterpretation": "You feel the pressure of desire for new experience. Your purpose involves channeling this creative pressure into focused, imaginative vision."
+      },
+      "42": {
+        "name": "Increase",
+        "theme": "Growth and completion",
+        "purposeInterpretation": "You have the energy to grow things to their full potential. Your purpose involves seeing things through to completion and maximizing what's already begun."
+      },
+      "43": {
+        "name": "Insight",
+        "theme": "Breakthrough thinking",
+        "purposeInterpretation": "You have breakthrough insights that can seem strange to others. Your purpose involves trusting and sharing your unique mental perspective, even when it challenges convention."
+      },
+      "44": {
+        "name": "Coming to Meet",
+        "theme": "Alertness and memory",
+        "purposeInterpretation": "You have instinctive pattern recognition: you sense what's coming based on what's come before. Your purpose involves using this instinct to navigate and warn."
+      },
+      "45": {
+        "name": "Gathering Together",
+        "theme": "The King/Queen",
+        "purposeInterpretation": "You naturally gather people and resources. Your purpose involves taking responsibility for a community or domain and ensuring everyone has what they need."
+      },
+      "46": {
+        "name": "Determination",
+        "theme": "Love of the body",
+        "purposeInterpretation": "You are deeply connected to your physical experience. Your purpose involves being fully embodied and discovering meaning through the physical world."
+      },
+      "47": {
+        "name": "Realization",
+        "theme": "Oppression and breakthrough",
+        "purposeInterpretation": "You experience mental pressure that, over time, resolves into clarity. Your purpose involves moving through confusion patiently until genuine realization arrives."
+      },
+      "48": {
+        "name": "Depth",
+        "theme": "The well of knowledge",
+        "purposeInterpretation": "You carry deep knowledge that feels inadequate until it's truly needed. Your purpose involves trusting that your depth will be called upon at the right moment."
+      },
+      "49": {
+        "name": "Revolution",
+        "theme": "Principles and rejection",
+        "purposeInterpretation": "You sense when things are fundamentally wrong and must change. Your purpose involves revolutionary transformation: accepting or rejecting based on deep principle."
+      },
+      "50": {
+        "name": "Values",
+        "theme": "Guardian of values",
+        "purposeInterpretation": "You carry responsibility for maintaining values and standards. Your purpose involves protecting and nurturing the rules that keep communities healthy."
+      },
+      "51": {
+        "name": "Shock",
+        "theme": "The arousing",
+        "purposeInterpretation": "You are meant to be shaken awake: and to shock others awake. Your purpose involves using unexpected experiences to catalyze spiritual awakening."
+      },
+      "52": {
+        "name": "Stillness",
+        "theme": "Keeping still",
+        "purposeInterpretation": "You have the gift of concentrated stillness. Your purpose involves creating focus and calm: being the mountain of stability amid chaos."
+      },
+      "53": {
+        "name": "Beginnings",
+        "theme": "Starting new cycles",
+        "purposeInterpretation": "You feel constant pressure to start new things. Your purpose involves initiating cycles of growth and maturation, even when completion isn't your job."
+      },
+      "54": {
+        "name": "Ambition",
+        "theme": "The marrying maiden",
+        "purposeInterpretation": "You carry deep ambition and drive for transformation. Your purpose involves channeling this intense energy toward material and spiritual ascent."
+      },
+      "55": {
+        "name": "Spirit",
+        "theme": "Emotional abundance",
+        "purposeInterpretation": "You access deep wells of emotional and spiritual richness. Your purpose involves living in emotional fullness and sharing the abundance of spirit."
+      },
+      "56": {
+        "name": "Stimulation",
+        "theme": "The wanderer",
+        "purposeInterpretation": "You are a natural storyteller who makes ideas vivid. Your purpose involves stimulating others through compelling narrative and colorful expression."
+      },
+      "57": {
+        "name": "Intuition",
+        "theme": "Gentle penetrating awareness",
+        "purposeInterpretation": "You have moment-to-moment intuitive clarity. Your purpose involves trusting your instinctive awareness and navigating life through present-moment sensing."
+      },
+      "58": {
+        "name": "Vitality",
+        "theme": "Joy and correction",
+        "purposeInterpretation": "You bring joyful energy to improving things. Your purpose involves finding what can be made better and infusing the process of improvement with vitality."
+      },
+      "59": {
+        "name": "Intimacy",
+        "theme": "Breaking down barriers",
+        "purposeInterpretation": "You dissolve walls between people. Your purpose involves creating genuine intimacy and fertility: emotional, creative, or biological."
+      },
+      "60": {
+        "name": "Limitation",
+        "theme": "Acceptance of limitation",
+        "purposeInterpretation": "You work brilliantly within constraints. Your purpose involves finding freedom and innovation within limitations, turning restrictions into creative fuel."
+      },
+      "61": {
+        "name": "Mystery",
+        "theme": "Inner truth",
+        "purposeInterpretation": "You are drawn to life's deepest mysteries. Your purpose involves sitting with the unknown and allowing inner truth to reveal itself in its own time."
+      },
+      "62": {
+        "name": "Detail",
+        "theme": "Precision in expression",
+        "purposeInterpretation": "You name things with precision. Your purpose involves finding the exact right words and details that make abstract concepts concrete and actionable."
+      },
+      "63": {
+        "name": "Doubt",
+        "theme": "After completion",
+        "purposeInterpretation": "You question everything: not from cynicism, but from a deep need for logical integrity. Your purpose involves using doubt as a tool for finding genuine truth."
+      },
+      "64": {
+        "name": "Before Completion",
+        "theme": "Confusion and resolution",
+        "purposeInterpretation": "You carry many memories and images seeking resolution. Your purpose involves patiently allowing the mental pressure of unresolved patterns to resolve into clarity and meaning."
+      }
+    },
+    "types": {
+      "Generator": {
+        "purposeExpression": "You are here to find work you love and master it. Your purpose unfolds through responding to what lights you up: not initiating from the mind. When your sacral says yes, you have unstoppable energy. When it says no, nothing can make you move.",
+        "strategy": "Wait to respond: your energy is magnetic, not initiating"
+      },
+      "Manifesting Generator": {
+        "purposeExpression": "You are here to find what you love, respond to it, and then make it happen fast. You're multi-passionate by design: not scattered. Your purpose involves sampling many things, keeping what resonates, and moving with extraordinary speed.",
+        "strategy": "Wait to respond, then inform before acting"
+      },
+      "Manifestor": {
+        "purposeExpression": "You are here to initiate and impact. Your purpose involves starting things that wouldn't exist without you. You are not here to wait for permission: you are here to inform others and move.",
+        "strategy": "Inform before you act: peace comes from communication, not permission"
+      },
+      "Projector": {
+        "purposeExpression": "You are here to guide, manage, and direct others' energy. Your purpose is fulfilled through recognition and invitation: not through doing more. You see how systems and people work in ways others can't.",
+        "strategy": "Wait for the invitation: your wisdom lands only when it's asked for"
+      },
+      "Reflector": {
+        "purposeExpression": "You are here to be the mirror of community health. Your purpose involves reflecting the truth of your environment back to those around you. You are deeply sensitive to the quality of your surroundings.",
+        "strategy": "Wait a lunar cycle for clarity: your truth emerges over 28 days"
+      }
+    },
+    "authorities": {
+      "Sacral Authority": "Your gut response is your truth: that deep 'uh-huh' or 'unh-unh' knows before your mind does",
+      "Emotional Authority": "Clarity comes over time, never in the moment: ride the emotional wave before making big decisions",
+      "Splenic Authority": "Your instinct speaks once, quietly, in the moment: if you hesitate, you lose it",
+      "Ego Authority": "Your willpower and heart tell you what's worth committing to: listen to what you truly want",
+      "Self-Projected Authority": "Your truth comes through hearing yourself speak: talk it out and notice what resonates",
+      "Mental Authority": "Your environment and the people you discuss with help you find clarity: you're designed to think out loud",
+      "Lunar Authority": "Your truth cycles with the moon: give yourself 28 days before any major life decision"
+    }
+  }
+}

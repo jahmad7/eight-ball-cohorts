@@ -1,0 +1,322 @@
+[
+  {
+    "gate": 17,
+    "startDegree": 0,
+    "endDegree": 5.625
+  },
+  {
+    "gate": 21,
+    "startDegree": 5.625,
+    "endDegree": 11.25
+  },
+  {
+    "gate": 51,
+    "startDegree": 11.25,
+    "endDegree": 16.875
+  },
+  {
+    "gate": 42,
+    "startDegree": 16.875,
+    "endDegree": 22.5
+  },
+  {
+    "gate": 3,
+    "startDegree": 22.5,
+    "endDegree": 28.125
+  },
+  {
+    "gate": 27,
+    "startDegree": 28.125,
+    "endDegree": 33.75
+  },
+  {
+    "gate": 24,
+    "startDegree": 33.75,
+    "endDegree": 39.375
+  },
+  {
+    "gate": 2,
+    "startDegree": 39.375,
+    "endDegree": 45
+  },
+  {
+    "gate": 23,
+    "startDegree": 45,
+    "endDegree": 50.625
+  },
+  {
+    "gate": 8,
+    "startDegree": 50.625,
+    "endDegree": 56.25
+  },
+  {
+    "gate": 20,
+    "startDegree": 56.25,
+    "endDegree": 61.875
+  },
+  {
+    "gate": 16,
+    "startDegree": 61.875,
+    "endDegree": 67.5
+  },
+  {
+    "gate": 35,
+    "startDegree": 67.5,
+    "endDegree": 73.125
+  },
+  {
+    "gate": 45,
+    "startDegree": 73.125,
+    "endDegree": 78.75
+  },
+  {
+    "gate": 12,
+    "startDegree": 78.75,
+    "endDegree": 84.375
+  },
+  {
+    "gate": 15,
+    "startDegree": 84.375,
+    "endDegree": 90
+  },
+  {
+    "gate": 52,
+    "startDegree": 90,
+    "endDegree": 95.625
+  },
+  {
+    "gate": 39,
+    "startDegree": 95.625,
+    "endDegree": 101.25
+  },
+  {
+    "gate": 53,
+    "startDegree": 101.25,
+    "endDegree": 106.875
+  },
+  {
+    "gate": 62,
+    "startDegree": 106.875,
+    "endDegree": 112.5
+  },
+  {
+    "gate": 56,
+    "startDegree": 112.5,
+    "endDegree": 118.125
+  },
+  {
+    "gate": 31,
+    "startDegree": 118.125,
+    "endDegree": 123.75
+  },
+  {
+    "gate": 33,
+    "startDegree": 123.75,
+    "endDegree": 129.375
+  },
+  {
+    "gate": 7,
+    "startDegree": 129.375,
+    "endDegree": 135
+  },
+  {
+    "gate": 4,
+    "startDegree": 135,
+    "endDegree": 140.625
+  },
+  {
+    "gate": 29,
+    "startDegree": 140.625,
+    "endDegree": 146.25
+  },
+  {
+    "gate": 59,
+    "startDegree": 146.25,
+    "endDegree": 151.875
+  },
+  {
+    "gate": 40,
+    "startDegree": 151.875,
+    "endDegree": 157.5
+  },
+  {
+    "gate": 64,
+    "startDegree": 157.5,
+    "endDegree": 163.125
+  },
+  {
+    "gate": 47,
+    "startDegree": 163.125,
+    "endDegree": 168.75
+  },
+  {
+    "gate": 6,
+    "startDegree": 168.75,
+    "endDegree": 174.375
+  },
+  {
+    "gate": 46,
+    "startDegree": 174.375,
+    "endDegree": 180
+  },
+  {
+    "gate": 18,
+    "startDegree": 180,
+    "endDegree": 185.625
+  },
+  {
+    "gate": 48,
+    "startDegree": 185.625,
+    "endDegree": 191.25
+  },
+  {
+    "gate": 57,
+    "startDegree": 191.25,
+    "endDegree": 196.875
+  },
+  {
+    "gate": 32,
+    "startDegree": 196.875,
+    "endDegree": 202.5
+  },
+  {
+    "gate": 50,
+    "startDegree": 202.5,
+    "endDegree": 208.125
+  },
+  {
+    "gate": 28,
+    "startDegree": 208.125,
+    "endDegree": 213.75
+  },
+  {
+    "gate": 44,
+    "startDegree": 213.75,
+    "endDegree": 219.375
+  },
+  {
+    "gate": 1,
+    "startDegree": 219.375,
+    "endDegree": 225
+  },
+  {
+    "gate": 43,
+    "startDegree": 225,
+    "endDegree": 230.625
+  },
+  {
+    "gate": 14,
+    "startDegree": 230.625,
+    "endDegree": 236.25
+  },
+  {
+    "gate": 34,
+    "startDegree": 236.25,
+    "endDegree": 241.875
+  },
+  {
+    "gate": 9,
+    "startDegree": 241.875,
+    "endDegree": 247.5
+  },
+  {
+    "gate": 5,
+    "startDegree": 247.5,
+    "endDegree": 253.125
+  },
+  {
+    "gate": 26,
+    "startDegree": 253.125,
+    "endDegree": 258.75
+  },
+  {
+    "gate": 11,
+    "startDegree": 258.75,
+    "endDegree": 264.375
+  },
+  {
+    "gate": 10,
+    "startDegree": 264.375,
+    "endDegree": 270
+  },
+  {
+    "gate": 58,
+    "startDegree": 270,
+    "endDegree": 275.625
+  },
+  {
+    "gate": 38,
+    "startDegree": 275.625,
+    "endDegree": 281.25
+  },
+  {
+    "gate": 54,
+    "startDegree": 281.25,
+    "endDegree": 286.875
+  },
+  {
+    "gate": 61,
+    "startDegree": 286.875,
+    "endDegree": 292.5
+  },
+  {
+    "gate": 60,
+    "startDegree": 292.5,
+    "endDegree": 298.125
+  },
+  {
+    "gate": 41,
+    "startDegree": 298.125,
+    "endDegree": 303.75
+  },
+  {
+    "gate": 19,
+    "startDegree": 303.75,
+    "endDegree": 309.375
+  },
+  {
+    "gate": 13,
+    "startDegree": 309.375,
+    "endDegree": 315
+  },
+  {
+    "gate": 49,
+    "startDegree": 315,
+    "endDegree": 320.625
+  },
+  {
+    "gate": 30,
+    "startDegree": 320.625,
+    "endDegree": 326.25
+  },
+  {
+    "gate": 55,
+    "startDegree": 326.25,
+    "endDegree": 331.875
+  },
+  {
+    "gate": 37,
+    "startDegree": 331.875,
+    "endDegree": 337.5
+  },
+  {
+    "gate": 63,
+    "startDegree": 337.5,
+    "endDegree": 343.125
+  },
+  {
+    "gate": 22,
+    "startDegree": 343.125,
+    "endDegree": 348.75
+  },
+  {
+    "gate": 36,
+    "startDegree": 348.75,
+    "endDegree": 354.375
+  },
+  {
+    "gate": 25,
+    "startDegree": 354.375,
+    "endDegree": 360
+  }
+]

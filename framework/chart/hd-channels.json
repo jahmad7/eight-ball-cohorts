@@ -1,0 +1,254 @@
+[
+  {
+    "gate1": 1,
+    "gate2": 8,
+    "center1": "G",
+    "center2": "Throat",
+    "name": "Inspiration"
+  },
+  {
+    "gate1": 2,
+    "gate2": 14,
+    "center1": "G",
+    "center2": "Sacral",
+    "name": "The Beat"
+  },
+  {
+    "gate1": 3,
+    "gate2": 60,
+    "center1": "Sacral",
+    "center2": "Root",
+    "name": "Mutation"
+  },
+  {
+    "gate1": 4,
+    "gate2": 63,
+    "center1": "Ajna",
+    "center2": "Head",
+    "name": "Logic"
+  },
+  {
+    "gate1": 5,
+    "gate2": 15,
+    "center1": "Sacral",
+    "center2": "G",
+    "name": "Rhythms"
+  },
+  {
+    "gate1": 6,
+    "gate2": 59,
+    "center1": "SolarPlexus",
+    "center2": "Sacral",
+    "name": "Intimacy"
+  },
+  {
+    "gate1": 7,
+    "gate2": 31,
+    "center1": "G",
+    "center2": "Throat",
+    "name": "The Alpha"
+  },
+  {
+    "gate1": 9,
+    "gate2": 52,
+    "center1": "Sacral",
+    "center2": "Root",
+    "name": "Concentration"
+  },
+  {
+    "gate1": 10,
+    "gate2": 20,
+    "center1": "G",
+    "center2": "Throat",
+    "name": "Awakening"
+  },
+  {
+    "gate1": 10,
+    "gate2": 34,
+    "center1": "G",
+    "center2": "Sacral",
+    "name": "Exploration"
+  },
+  {
+    "gate1": 10,
+    "gate2": 57,
+    "center1": "G",
+    "center2": "Spleen",
+    "name": "Perfected Form"
+  },
+  {
+    "gate1": 11,
+    "gate2": 56,
+    "center1": "Ajna",
+    "center2": "Throat",
+    "name": "Curiosity"
+  },
+  {
+    "gate1": 12,
+    "gate2": 22,
+    "center1": "Throat",
+    "center2": "SolarPlexus",
+    "name": "Openness"
+  },
+  {
+    "gate1": 13,
+    "gate2": 33,
+    "center1": "G",
+    "center2": "Throat",
+    "name": "The Prodigal"
+  },
+  {
+    "gate1": 16,
+    "gate2": 48,
+    "center1": "Throat",
+    "center2": "Spleen",
+    "name": "The Wavelength"
+  },
+  {
+    "gate1": 17,
+    "gate2": 62,
+    "center1": "Ajna",
+    "center2": "Throat",
+    "name": "Acceptance"
+  },
+  {
+    "gate1": 18,
+    "gate2": 58,
+    "center1": "Spleen",
+    "center2": "Root",
+    "name": "Judgment"
+  },
+  {
+    "gate1": 19,
+    "gate2": 49,
+    "center1": "Root",
+    "center2": "SolarPlexus",
+    "name": "Synthesis"
+  },
+  {
+    "gate1": 20,
+    "gate2": 34,
+    "center1": "Throat",
+    "center2": "Sacral",
+    "name": "Charisma"
+  },
+  {
+    "gate1": 20,
+    "gate2": 57,
+    "center1": "Throat",
+    "center2": "Spleen",
+    "name": "The Brainwave"
+  },
+  {
+    "gate1": 21,
+    "gate2": 45,
+    "center1": "Heart",
+    "center2": "Throat",
+    "name": "Money"
+  },
+  {
+    "gate1": 23,
+    "gate2": 43,
+    "center1": "Throat",
+    "center2": "Ajna",
+    "name": "Structuring"
+  },
+  {
+    "gate1": 24,
+    "gate2": 61,
+    "center1": "Ajna",
+    "center2": "Head",
+    "name": "Awareness"
+  },
+  {
+    "gate1": 25,
+    "gate2": 51,
+    "center1": "G",
+    "center2": "Heart",
+    "name": "Initiation"
+  },
+  {
+    "gate1": 26,
+    "gate2": 44,
+    "center1": "Heart",
+    "center2": "Spleen",
+    "name": "Surrender"
+  },
+  {
+    "gate1": 27,
+    "gate2": 50,
+    "center1": "Sacral",
+    "center2": "Spleen",
+    "name": "Preservation"
+  },
+  {
+    "gate1": 28,
+    "gate2": 38,
+    "center1": "Spleen",
+    "center2": "Root",
+    "name": "Struggle"
+  },
+  {
+    "gate1": 29,
+    "gate2": 46,
+    "center1": "Sacral",
+    "center2": "G",
+    "name": "Discovery"
+  },
+  {
+    "gate1": 30,
+    "gate2": 41,
+    "center1": "SolarPlexus",
+    "center2": "Root",
+    "name": "Recognition"
+  },
+  {
+    "gate1": 32,
+    "gate2": 54,
+    "center1": "Spleen",
+    "center2": "Root",
+    "name": "Transformation"
+  },
+  {
+    "gate1": 34,
+    "gate2": 57,
+    "center1": "Sacral",
+    "center2": "Spleen",
+    "name": "Power"
+  },
+  {
+    "gate1": 35,
+    "gate2": 36,
+    "center1": "Throat",
+    "center2": "SolarPlexus",
+    "name": "Transitoriness"
+  },
+  {
+    "gate1": 37,
+    "gate2": 40,
+    "center1": "SolarPlexus",
+    "center2": "Heart",
+    "name": "Community"
+  },
+  {
+    "gate1": 39,
+    "gate2": 55,
+    "center1": "Root",
+    "center2": "SolarPlexus",
+    "name": "Emoting"
+  },
+  {
+    "gate1": 42,
+    "gate2": 53,
+    "center1": "Sacral",
+    "center2": "Root",
+    "name": "Maturation"
+  },
+  {
+    "gate1": 47,
+    "gate2": 64,
+    "center1": "Ajna",
+    "center2": "Head",
+    "name": "Abstraction"
+  }
+]

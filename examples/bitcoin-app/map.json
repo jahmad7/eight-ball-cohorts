@@ -1,0 +1,64 @@
+{
+  "note": "An illustration for a made-up Bitcoin buying app. Every rule is a hypothesis and none has been checked against real people.",
+  "rules": [
+    { "name": "Moves most coins to their own wallet: wants control over what is theirs", "when": [{ "fact": "self_custody_share", "is": ">=", "value": 0.8 }], "answer": { "question": "AE_Q1", "ranked": ["opt_a"] }, "confidence": 0.45 },
+    { "name": "Turned on every security setting and read the pages first: does things the proper way", "when": [{ "fact": "security_features_on", "is": "=", "value": 4 }, { "fact": "help_pages_before_first_buy", "is": ">=", "value": 3 }], "answer": { "question": "AE_Q1", "ranked": ["opt_b"] }, "confidence": 0.4 },
+    { "name": "Set a recurring buy and leaves it alone: goes along without fuss", "when": [{ "fact": "recurring_buy_months", "is": ">=", "value": 6 }, { "fact": "trades_per_month", "is": "<=", "value": 1 }, { "fact": "price_checks_per_day", "is": "<=", "value": 1 }], "answer": { "question": "AE_Q1", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Sends referrals: starts by bringing other people in", "when": [{ "fact": "referrals_sent", "is": ">=", "value": 3 }], "answer": { "question": "AE_Q2", "ranked": ["opt_a"] }, "confidence": 0.3 },
+    { "name": "Long streak and active trading: shows up and makes themselves known", "when": [{ "fact": "streak_days", "is": ">=", "value": 60 }, { "fact": "trades_per_month", "is": ">=", "value": 4 }], "answer": { "question": "AE_Q2", "ranked": ["opt_b"] }, "confidence": 0.3 },
+
+    { "name": "Read deeply before acting: digs into what is actually happening", "when": [{ "fact": "help_pages_before_first_buy", "is": ">=", "value": 4 }, { "fact": "learn_articles_read", "is": ">=", "value": 5 }], "answer": { "question": "AE_Q3", "ranked": ["opt_a"] }, "confidence": 0.45 },
+    { "name": "Checks the price constantly but rarely trades: scans for what could go wrong", "when": [{ "fact": "price_checks_per_day", "is": ">=", "value": 8 }, { "fact": "trades_per_month", "is": "<=", "value": 1 }], "answer": { "question": "AE_Q3", "ranked": ["opt_b"] }, "confidence": 0.45 },
+    { "name": "Buys into rising prices: drawn to what could come of it", "when": [{ "fact": "peak_buys", "is": ">=", "value": 3 }], "answer": { "question": "AE_Q3", "ranked": ["opt_c"] }, "confidence": 0.35 },
+
+    { "name": "Long streak alongside a steady recurring buy: organised and driven to keep it up", "when": [{ "fact": "streak_days", "is": ">=", "value": 60 }, { "fact": "recurring_buy_months", "is": ">=", "value": 6 }], "answer": { "question": "AE_Q4", "ranked": ["opt_a"] }, "confidence": 0.4 },
+    { "name": "Trades very often: keeps trying new angles", "when": [{ "fact": "trades_per_month", "is": ">=", "value": 10 }], "answer": { "question": "AE_Q4", "ranked": ["opt_b"] }, "confidence": 0.35 },
+    { "name": "Buys hard into drops and holds the coins themselves: acts decisively under pressure", "when": [{ "fact": "dip_buys", "is": ">=", "value": 3 }, { "fact": "self_custody_share", "is": ">=", "value": 0.8 }], "answer": { "question": "AE_Q4", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Every security setting on: works out the right thing to do", "when": [{ "fact": "security_features_on", "is": "=", "value": 4 }], "answer": { "question": "AE_Q5", "ranked": ["opt_a"] }, "confidence": 0.3 },
+    { "name": "Refers and sends to others often: first move is toward other people", "when": [{ "fact": "referrals_sent", "is": ">=", "value": 3 }, { "fact": "p2p_sends_per_month", "is": ">=", "value": 4 }], "answer": { "question": "AE_Q5", "ranked": ["opt_b"] }, "confidence": 0.45 },
+    { "name": "Waited two weeks and read up before a first buy: asks what is really needed first", "when": [{ "fact": "days_to_first_buy", "is": ">=", "value": 14 }, { "fact": "help_pages_before_first_buy", "is": ">=", "value": 3 }], "answer": { "question": "AE_Q5", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Reads the learning section heavily: disappears into something interesting", "when": [{ "fact": "learn_articles_read", "is": ">=", "value": 10 }], "answer": { "question": "AE_Q6", "ranked": ["opt_b"] }, "confidence": 0.4 },
+    { "name": "Steady recurring buy and barely opens the app: content to leave things be", "when": [{ "fact": "recurring_buy_months", "is": ">=", "value": 6 }, { "fact": "price_checks_per_day", "is": "<=", "value": 1 }], "answer": { "question": "AE_Q6", "ranked": ["opt_c"] }, "confidence": 0.35 },
+
+    { "name": "Refers others: turns toward people", "when": [{ "fact": "referrals_sent", "is": ">=", "value": 3 }], "answer": { "question": "AE_Q7", "ranked": ["opt_a"] }, "confidence": 0.3 },
+    { "name": "Trades very often: quick to look at what else is possible", "when": [{ "fact": "trades_per_month", "is": ">=", "value": 10 }], "answer": { "question": "AE_Q7", "ranked": ["opt_b"] }, "confidence": 0.35 },
+    { "name": "A year of recurring buys with no pause: trusts it will work out", "when": [{ "fact": "recurring_buy_months", "is": ">=", "value": 12 }, { "fact": "recurring_buy_pauses", "is": "=", "value": 0 }, { "fact": "price_checks_per_day", "is": "<=", "value": 1 }], "answer": { "question": "AE_Q7", "ranked": ["opt_c"] }, "confidence": 0.3 },
+
+    { "name": "Every security setting on: makes sure nothing is wrong", "when": [{ "fact": "security_features_on", "is": "=", "value": 4 }, { "fact": "days_to_first_buy", "is": ">=", "value": 14 }], "answer": { "question": "AE_Q8", "ranked": ["opt_a"] }, "confidence": 0.3 },
+    { "name": "Very long streak: cares that the effort shows", "when": [{ "fact": "streak_days", "is": ">=", "value": 60 }], "answer": { "question": "AE_Q8", "ranked": ["opt_b"] }, "confidence": 0.35 },
+    { "name": "Read help pages and many articles: wants to understand every layer", "when": [{ "fact": "learn_articles_read", "is": ">=", "value": 10 }, { "fact": "help_pages_before_first_buy", "is": ">=", "value": 4 }], "answer": { "question": "AE_Q8", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Slow to start and watches the price closely: questions things before trusting", "when": [{ "fact": "price_checks_per_day", "is": ">=", "value": 8 }, { "fact": "days_to_first_buy", "is": ">=", "value": 14 }], "answer": { "question": "AE_Q9", "ranked": ["opt_b"] }, "confidence": 0.4 },
+    { "name": "Holds their own coins and buys drops: goes straight at things", "when": [{ "fact": "self_custody_share", "is": ">=", "value": 0.8 }, { "fact": "dip_buys", "is": ">=", "value": 3 }], "answer": { "question": "AE_Q9", "ranked": ["opt_c"] }, "confidence": 0.35 },
+
+    { "name": "Security settings on and a steady recurring buy: values things being stable and handled", "when": [{ "fact": "security_features_on", "is": ">=", "value": 3 }, { "fact": "recurring_buy_months", "is": ">=", "value": 6 }], "answer": { "question": "AE_INSTINCT_1", "ranked": ["opt_a"] }, "confidence": 0.45 },
+    { "name": "Sends to and refers other people often: values being part of a group", "when": [{ "fact": "p2p_sends_per_month", "is": ">=", "value": 4 }, { "fact": "referrals_sent", "is": ">=", "value": 3 }], "answer": { "question": "AE_INSTINCT_1", "ranked": ["opt_c"] }, "confidence": 0.45 },
+
+    { "name": "Buys into drops: says or does it there and then", "when": [{ "fact": "dip_buys", "is": ">=", "value": 3 }], "answer": { "question": "AS_Q1", "ranked": ["opt_a"] }, "confidence": 0.3 },
+    { "name": "Every security setting on: handles things the right way", "when": [{ "fact": "security_features_on", "is": "=", "value": 4 }], "answer": { "question": "AS_Q1", "ranked": ["opt_b"] }, "confidence": 0.35 },
+    { "name": "Active trader with a streak: looks for the approach that works", "when": [{ "fact": "trades_per_month", "is": ">=", "value": 4 }, { "fact": "streak_days", "is": ">=", "value": 30 }], "answer": { "question": "AS_Q1", "ranked": ["opt_c"] }, "confidence": 0.35 },
+
+    { "name": "Long streak: goes with what has a record of paying off", "when": [{ "fact": "streak_days", "is": ">=", "value": 60 }], "answer": { "question": "AS_Q2", "ranked": ["opt_a"] }, "confidence": 0.35 },
+    { "name": "Sends to other people often: chooses where the people are real", "when": [{ "fact": "p2p_sends_per_month", "is": ">=", "value": 4 }], "answer": { "question": "AS_Q2", "ranked": ["opt_b"] }, "confidence": 0.35 },
+    { "name": "Reads widely and holds their own coins: wants to work at depth, on their own terms", "when": [{ "fact": "learn_articles_read", "is": ">=", "value": 10 }, { "fact": "self_custody_share", "is": ">=", "value": 0.5 }], "answer": { "question": "AS_Q2", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Buys drops on impulse: most themselves doing exactly what they want", "when": [{ "fact": "dip_buys", "is": ">=", "value": 3 }], "answer": { "question": "AS_Q4", "ranked": ["opt_b"] }, "confidence": 0.35 },
+    { "name": "Security on and a steady plan: most themselves living by their rules", "when": [{ "fact": "security_features_on", "is": ">=", "value": 3 }, { "fact": "recurring_buy_months", "is": ">=", "value": 6 }, { "fact": "recurring_buy_pauses", "is": "=", "value": 0 }], "answer": { "question": "AS_Q4", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Kept a recurring buy going without a pause: keeps their word", "when": [{ "fact": "recurring_buy_months", "is": ">=", "value": 6 }, { "fact": "recurring_buy_pauses", "is": "=", "value": 0 }, { "fact": "trades_per_month", "is": "<=", "value": 2 }], "answer": { "question": "AS_Q5", "ranked": ["opt_a"] }, "confidence": 0.45 },
+    { "name": "Streak and active trading: wants the best result to win", "when": [{ "fact": "streak_days", "is": ">=", "value": 60 }, { "fact": "trades_per_month", "is": ">=", "value": 4 }], "answer": { "question": "AS_Q5", "ranked": ["opt_b"] }, "confidence": 0.4 },
+    { "name": "Refers and sends to others: wants nobody left behind", "when": [{ "fact": "referrals_sent", "is": ">=", "value": 3 }, { "fact": "p2p_sends_per_month", "is": ">=", "value": 4 }], "answer": { "question": "AS_Q5", "ranked": ["opt_c"] }, "confidence": 0.4 },
+
+    { "name": "Buys drops: the urge to just go for it", "when": [{ "fact": "dip_buys", "is": ">=", "value": 3 }], "answer": { "question": "AS_Q6", "ranked": ["opt_a"] }, "confidence": 0.4 },
+    { "name": "Reads the learning section heavily: steps back to reframe", "when": [{ "fact": "learn_articles_read", "is": ">=", "value": 10 }], "answer": { "question": "AS_Q6", "ranked": ["opt_b"] }, "confidence": 0.35 },
+
+    { "name": "A year of recurring buys with no pause: goes back to what they know is true", "when": [{ "fact": "recurring_buy_months", "is": ">=", "value": 12 }, { "fact": "recurring_buy_pauses", "is": "=", "value": 0 }], "answer": { "question": "AS_Q9", "ranked": ["opt_a"] }, "confidence": 0.4 },
+    { "name": "Reads widely and holds their own coins: weighs every view", "when": [{ "fact": "learn_articles_read", "is": ">=", "value": 10 }, { "fact": "self_custody_share", "is": ">=", "value": 0.5 }], "answer": { "question": "AS_Q9", "ranked": ["opt_b"] }, "confidence": 0.4 },
+
+    { "name": "Buys both drops and rises: the thrill of going for it", "when": [{ "fact": "dip_buys", "is": ">=", "value": 3 }, { "fact": "peak_buys", "is": ">=", "value": 1 }], "answer": { "question": "AS_Q10", "ranked": ["opt_a"] }, "confidence": 0.35 },
+    { "name": "Streak with a steady recurring buy: building something of their own", "when": [{ "fact": "streak_days", "is": ">=", "value": 60 }, { "fact": "recurring_buy_months", "is": ">=", "value": 6 }], "answer": { "question": "AS_Q10", "ranked": ["opt_b"] }, "confidence": 0.4 }
+  ]
+}

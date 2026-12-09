@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+# real user data never belongs in this repository
+*.local.json
+data/

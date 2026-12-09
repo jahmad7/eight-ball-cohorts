@@ -1,0 +1,1335 @@
+[
+  {
+    "id": "u_1041",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Buys the top model within days of launch, posts results, asks support how to qualify for the pro tier"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q4",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.8,
+        "evidence": "Buys the top model within days of launch, posts results, asks support how to qualify for the pro tier"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q8",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Buys the top model within days of launch, posts results, asks support how to qualify for the pro tier"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.8,
+        "evidence": "Compares specifications and price per use before every order; left a review ranking three brands by weight saved"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.8,
+        "evidence": "Compares specifications and price per use before every order; left a review ranking three brands by weight saved"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Compares specifications and price per use before every order; left a review ranking three brands by weight saved"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.8,
+        "evidence": "Compares specifications and price per use before every order; left a review ranking three brands by weight saved"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q10",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Compares specifications and price per use before every order; left a review ranking three brands by weight saved"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ],
+    "birth": {
+      "date": "1988-03-27",
+      "time": "09:15",
+      "timezone": "Europe/London",
+      "lat": 51.5072,
+      "lng": -0.1276
+    }
+  },
+  {
+    "id": "u_1187",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Tracks personal bests in the app daily and upgrades gear after each milestone"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q4",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.7,
+        "evidence": "Tracks personal bests in the app daily and upgrades gear after each milestone"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q8",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Tracks personal bests in the app daily and upgrades gear after each milestone"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.7,
+        "evidence": "Chooses whatever the comparison table says performs best"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.7,
+        "evidence": "Chooses whatever the comparison table says performs best"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Chooses whatever the comparison table says performs best"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.7,
+        "evidence": "Chooses whatever the comparison table says performs best"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q10",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Chooses whatever the comparison table says performs best"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ]
+  },
+  {
+    "id": "u_2210",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reads returns policy before ordering, asks support to confirm compatibility twice, only buys items with 200+ reviews"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reads returns policy before ordering, asks support to confirm compatibility twice, only buys items with 200+ reviews"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reads returns policy before ordering, asks support to confirm compatibility twice, only buys items with 200+ reviews"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.75,
+        "evidence": "Sticks to one brand for years and follows the manufacturer's care instructions to the letter"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q4",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.75,
+        "evidence": "Sticks to one brand for years and follows the manufacturer's care instructions to the letter"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.75,
+        "evidence": "Sticks to one brand for years and follows the manufacturer's care instructions to the letter"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.75,
+        "evidence": "Sticks to one brand for years and follows the manufacturer's care instructions to the letter"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ],
+    "birth": {
+      "date": "1979-11-02",
+      "time": "22:40",
+      "timezone": "America/Chicago",
+      "lat": 41.8781,
+      "lng": -87.6298
+    }
+  },
+  {
+    "id": "u_2377",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.6,
+        "evidence": "Asks the community forum what others chose before every purchase"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.6,
+        "evidence": "Asks the community forum what others chose before every purchase"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.6,
+        "evidence": "Asks the community forum what others chose before every purchase"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.6,
+        "evidence": "Filters by repair programme and fair-labour badge; joins local clean-up events the shop runs"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.6,
+        "evidence": "Filters by repair programme and fair-labour badge; joins local clean-up events the shop runs"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.6,
+        "evidence": "Filters by repair programme and fair-labour badge; joins local clean-up events the shop runs"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q8",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.6,
+        "evidence": "Filters by repair programme and fair-labour badge; joins local clean-up events the shop runs"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ]
+  },
+  {
+    "id": "u_3052",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.8,
+        "evidence": "Downloads every technical sheet, never contacts support, takes three weeks from first view to order"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q6",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Downloads every technical sheet, never contacts support, takes three weeks from first view to order"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q8",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.8,
+        "evidence": "Downloads every technical sheet, never contacts support, takes three weeks from first view to order"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.8,
+        "evidence": "Reviews discuss trade-offs between materials and when each makes sense"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Reviews discuss trade-offs between materials and when each makes sense"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q6",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Reviews discuss trade-offs between materials and when each makes sense"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.8,
+        "evidence": "Reviews discuss trade-offs between materials and when each makes sense"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ],
+    "birth": {
+      "date": "1992-07-08",
+      "time": "04:05",
+      "timezone": "Asia/Tokyo",
+      "lat": 35.6762,
+      "lng": 139.6503
+    }
+  },
+  {
+    "id": "u_3319",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.65,
+        "evidence": "Orders across six activity categories in a year, redeems every early-access offer, rarely reorders the same item"
+      },
+      {
+        "question": "AE_Q4",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.65,
+        "evidence": "Orders across six activity categories in a year, redeems every early-access offer, rarely reorders the same item"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.65,
+        "evidence": "Orders across six activity categories in a year, redeems every early-access offer, rarely reorders the same item"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.65,
+        "evidence": "Jumps on new releases that promise better performance"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.65,
+        "evidence": "Jumps on new releases that promise better performance"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.65,
+        "evidence": "Jumps on new releases that promise better performance"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.65,
+        "evidence": "Jumps on new releases that promise better performance"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q10",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.65,
+        "evidence": "Jumps on new releases that promise better performance"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ],
+    "birth": {
+      "date": "1996-04-14"
+    }
+  },
+  {
+    "id": "u_4108",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.6,
+        "evidence": "Accepts the recommended bundle unchanged, never disputes a late delivery, picks the default option"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q6",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.6,
+        "evidence": "Accepts the recommended bundle unchanged, never disputes a late delivery, picks the default option"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.6,
+        "evidence": "Accepts the recommended bundle unchanged, never disputes a late delivery, picks the default option"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.6,
+        "evidence": "Buys for group trips and mentions friends in every review"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.6,
+        "evidence": "Buys for group trips and mentions friends in every review"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.6,
+        "evidence": "Buys for group trips and mentions friends in every review"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q8",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.6,
+        "evidence": "Buys for group trips and mentions friends in every review"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ]
+  },
+  {
+    "id": "u_4420",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.85,
+        "evidence": "Support messages are two lines and state what is wrong and what they expect done; escalated once to a manager and thanked them when it was fixed"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q4",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.85,
+        "evidence": "Support messages are two lines and state what is wrong and what they expect done; escalated once to a manager and thanked them when it was fixed"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.85,
+        "evidence": "Support messages are two lines and state what is wrong and what they expect done; escalated once to a manager and thanked them when it was fixed"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.85,
+        "evidence": "Chooses the toughest-rated gear and pays for next-day delivery every time"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q4",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.85,
+        "evidence": "Chooses the toughest-rated gear and pays for next-day delivery every time"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q6",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.85,
+        "evidence": "Chooses the toughest-rated gear and pays for next-day delivery every time"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q8",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.85,
+        "evidence": "Chooses the toughest-rated gear and pays for next-day delivery every time"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q10",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.85,
+        "evidence": "Chooses the toughest-rated gear and pays for next-day delivery every time"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ],
+    "birth": {
+      "date": "1984-08-19"
+    }
+  },
+  {
+    "id": "u_5003",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.7,
+        "evidence": "Most orders are gifts with a note; reviews describe how the recipient liked it"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Most orders are gifts with a note; reviews describe how the recipient liked it"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.7,
+        "evidence": "Most orders are gifts with a note; reviews describe how the recipient liked it"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q2",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Donates loyalty points to the shop's youth programme"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.7,
+        "evidence": "Donates loyalty points to the shop's youth programme"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.7,
+        "evidence": "Donates loyalty points to the shop's youth programme"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q8",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.7,
+        "evidence": "Donates loyalty points to the shop's youth programme"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ]
+  },
+  {
+    "id": "u_5560",
+    "answers": [
+      {
+        "question": "AE_Q1",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reported a stitching fault with photographs and a description of the correct seam; follows up until it is resolved properly"
+      },
+      {
+        "question": "AE_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q5",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reported a stitching fault with photographs and a description of the correct seam; follows up until it is resolved properly"
+      },
+      {
+        "question": "AE_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AE_Q8",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reported a stitching fault with photographs and a description of the correct seam; follows up until it is resolved properly"
+      },
+      {
+        "question": "AE_Q9",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q1",
+        "ranked": [
+          "opt_b"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reviews judge whether a product does what the label says"
+      },
+      {
+        "question": "AS_Q3",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q4",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reviews judge whether a product does what the label says"
+      },
+      {
+        "question": "AS_Q5",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reviews judge whether a product does what the label says"
+      },
+      {
+        "question": "AS_Q7",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.3,
+        "evidence": "Weak signal: one message in this direction"
+      },
+      {
+        "question": "AS_Q9",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.75,
+        "evidence": "Reviews judge whether a product does what the label says"
+      },
+      {
+        "question": "AE_INSTINCT_1",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      },
+      {
+        "question": "AE_INSTINCT_2",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.5,
+        "evidence": "Pattern across orders and reviews"
+      }
+    ]
+  },
+  {
+    "id": "u_6001",
+    "answers": [
+      {
+        "question": "AE_Q2",
+        "ranked": [
+          "opt_c"
+        ],
+        "confidence": 0.4,
+        "evidence": "One custom-colour order and one review about wanting something nobody else has"
+      },
+      {
+        "question": "AE_Q6",
+        "ranked": [
+          "opt_a"
+        ],
+        "confidence": 0.4,
+        "evidence": "One custom-colour order and one review about wanting something nobody else has"
+      }
+    ]
+  },
+  {
+    "id": "u_6002",
+    "answers": [],
+    "birth": {
+      "date": "2001-12-30",
+      "time": "13:00",
+      "timezone": "Australia/Sydney",
+      "lat": -33.8688,
+      "lng": 151.2093
+    }
+  }
+]
